@@ -1,17 +1,22 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   BookOpen,
   Bookmark,
+  Calendar,
   CheckCircle2,
   Download,
   Flame,
   Globe,
   Moon,
+  Newspaper,
   Plus,
+  RotateCcw,
+  Rss,
   Share,
   Smartphone,
   Sparkles,
   Sun,
+  Trash2,
 } from 'lucide-react';
 import { AppSettings, UserStats } from '../types';
 
@@ -20,11 +25,14 @@ interface ProfileViewProps {
   settings: AppSettings;
   savedCount: number;
   customCount: number;
+  dueFlashbackCount: number;
   canPromptInstall: boolean;
   isInstalled: boolean;
   isIos: boolean;
   onPromptInstall: () => void;
   onUpdateSettings: (patch: Partial<AppSettings>) => void;
+  onAddCustomRss: (url: string) => boolean;
+  onRemoveCustomRss: (url: string) => void;
   onExportBackup: () => void;
   onOpenCreateModal: () => void;
 }
@@ -48,17 +56,35 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
   settings,
   savedCount,
   customCount,
+  dueFlashbackCount,
   canPromptInstall,
   isInstalled,
   isIos,
   onPromptInstall,
   onUpdateSettings,
+  onAddCustomRss,
+  onRemoveCustomRss,
   onExportBackup,
   onOpenCreateModal,
 }) => {
+  const [rssInput, setRssInput] = useState('');
+  const [rssError, setRssError] = useState('');
+
   const readToday = stats.readTodayIds.length;
   const pct = Math.min(100, Math.round((readToday / Math.max(1, stats.dailyGoal)) * 100));
   const last7 = getLast7Days();
+
+  const handleAddRss = (e: React.FormEvent) => {
+    e.preventDefault();
+    setRssError('');
+    if (!rssInput.trim()) return;
+    const ok = onAddCustomRss(rssInput);
+    if (ok) {
+      setRssInput('');
+    } else {
+      setRssError('Enter a valid https:// RSS or Substack feed URL.');
+    }
+  };
 
   return (
     <div className="no-scrollbar h-full overflow-y-auto px-4 pt-safe pb-24 sm:px-6">
@@ -116,7 +142,6 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
           </div>
         </div>
 
-        {/* Progress Bar */}
         <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-white/10">
           <div
             className="h-full rounded-full bg-gradient-to-r from-amber-400 to-emerald-400 transition-all duration-500"
@@ -124,7 +149,6 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
           />
         </div>
 
-        {/* 7-Day Activity Strip */}
         <div className="mt-4 grid grid-cols-7 gap-1.5">
           {last7.map((d) => {
             const active = stats.activeDates.includes(d.key);
@@ -207,7 +231,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
               </p>
             ) : (
               <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                Open this app in Chrome or Safari on your phone and tap{' '}
+                Open your deployed URL in Chrome or Safari on your phone and tap{' '}
                 <strong>Install App</strong> or <strong>Add to Home Screen</strong>.
               </p>
             )}
@@ -215,10 +239,10 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
         </div>
       </div>
 
-      {/* Preferences */}
+      {/* Live Sources & Anti-Staleness Settings */}
       <div className="mt-4 space-y-2.5">
         <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400">
-          Feed &amp; Goal Settings
+          Sources &amp; Freshness
         </h2>
 
         {/* Daily Goal Selector */}
@@ -249,16 +273,79 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
           </div>
         </div>
 
-        {/* Toggle Live Wikipedia */}
+        {/* #1 Wikimedia Daily Featured + On This Day */}
+        <label className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-white/10 dark:bg-[#131824]">
+          <div className="flex items-center gap-3">
+            <Calendar className="h-4 w-4 text-amber-500" />
+            <div>
+              <div className="text-sm font-semibold text-slate-900 dark:text-white">
+                Wikimedia Daily &amp; On This Day
+              </div>
+              <div className="text-xs text-slate-500 dark:text-slate-400">
+                Featured articles, history &amp; trending knowledge daily
+              </div>
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            checked={settings.enableDailyFeatured}
+            onChange={(e) => onUpdateSettings({ enableDailyFeatured: e.target.checked })}
+            className="h-5 w-5 accent-amber-400"
+          />
+        </label>
+
+        {/* #1 Hacker News Front-Page Essays */}
+        <label className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-white/10 dark:bg-[#131824]">
+          <div className="flex items-center gap-3">
+            <Newspaper className="h-4 w-4 text-orange-500" />
+            <div>
+              <div className="text-sm font-semibold text-slate-900 dark:text-white">
+                Hacker News Essays
+              </div>
+              <div className="text-xs text-slate-500 dark:text-slate-400">
+                High-signal science, tech &amp; craft articles
+              </div>
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            checked={settings.enableHackerNews}
+            onChange={(e) => onUpdateSettings({ enableHackerNews: e.target.checked })}
+            className="h-5 w-5 accent-amber-400"
+          />
+        </label>
+
+        {/* #2 Curated RSS Blogs */}
+        <label className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-white/10 dark:bg-[#131824]">
+          <div className="flex items-center gap-3">
+            <Rss className="h-4 w-4 text-emerald-500" />
+            <div>
+              <div className="text-sm font-semibold text-slate-900 dark:text-white">
+                Curated RSS Blogs (Netlify)
+              </div>
+              <div className="text-xs text-slate-500 dark:text-slate-400">
+                Farnam Street, Aeon, Psyche, Quanta &amp; more
+              </div>
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            checked={settings.enableRssFeeds}
+            onChange={(e) => onUpdateSettings({ enableRssFeeds: e.target.checked })}
+            className="h-5 w-5 accent-amber-400"
+          />
+        </label>
+
+        {/* #1 Wikipedia Live */}
         <label className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-white/10 dark:bg-[#131824]">
           <div className="flex items-center gap-3">
             <Globe className="h-4 w-4 text-blue-500" />
             <div>
               <div className="text-sm font-semibold text-slate-900 dark:text-white">
-                Live Wikipedia Discoveries
+                Wikipedia Random &amp; Concepts
               </div>
               <div className="text-xs text-slate-500 dark:text-slate-400">
-                Mix fresh Wikipedia micro-articles into feed
+                Mental models &amp; serendipitous discoveries
               </div>
             </div>
           </div>
@@ -270,16 +357,16 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
           />
         </label>
 
-        {/* Toggle Live Quotes */}
+        {/* #1 Wikiquote & Quotes */}
         <label className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-white/10 dark:bg-[#131824]">
           <div className="flex items-center gap-3">
             <Sparkles className="h-4 w-4 text-fuchsia-500" />
             <div>
               <div className="text-sm font-semibold text-slate-900 dark:text-white">
-                Live Inspiration Quotes
+                Wikiquote &amp; Inspiration
               </div>
               <div className="text-xs text-slate-500 dark:text-slate-400">
-                Sprinkle quotes with reflection prompts
+                Philosopher &amp; scientist quotes with prompts
               </div>
             </div>
           </div>
@@ -290,6 +377,83 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
             className="h-5 w-5 accent-amber-400"
           />
         </label>
+
+        {/* #4 Spaced-Repetition Flashbacks */}
+        <label className="flex cursor-pointer items-center justify-between rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-white/10 dark:bg-[#131824]">
+          <div className="flex items-center gap-3">
+            <RotateCcw className="h-4 w-4 text-amber-400" />
+            <div>
+              <div className="text-sm font-semibold text-slate-900 dark:text-white">
+                Spaced-Repetition Flashbacks
+              </div>
+              <div className="text-xs text-slate-500 dark:text-slate-400">
+                Resurface stashed ideas for recall
+                {dueFlashbackCount > 0 ? ` (${dueFlashbackCount} due)` : ''}
+              </div>
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            checked={settings.enableFlashbacks}
+            onChange={(e) => onUpdateSettings({ enableFlashbacks: e.target.checked })}
+            className="h-5 w-5 accent-amber-400"
+          />
+        </label>
+
+        {/* #2 Custom RSS / Substack Subscriptions */}
+        <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-white/10 dark:bg-[#131824]">
+          <div className="flex items-center gap-2 text-sm font-semibold text-slate-900 dark:text-white">
+            <Rss className="h-4 w-4 text-amber-400" />
+            Your Custom RSS / Substack Feeds
+          </div>
+          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+            Paste any blog or Substack RSS URL (e.g.{' '}
+            <code className="rounded bg-slate-100 px-1 py-0.5 text-[11px] dark:bg-white/10">
+              https://example.substack.com/feed
+            </code>
+            ) to mix it into your feed on Netlify.
+          </p>
+
+          <form onSubmit={handleAddRss} className="mt-2.5 flex gap-2">
+            <input
+              type="url"
+              value={rssInput}
+              onChange={(e) => setRssInput(e.target.value)}
+              placeholder="https://…/feed"
+              className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-900 outline-none focus:border-amber-400 dark:border-white/10 dark:bg-white/5 dark:text-white"
+            />
+            <button
+              type="submit"
+              className="shrink-0 rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Add
+            </button>
+          </form>
+          {rssError && <p className="mt-1.5 text-xs text-rose-500">{rssError}</p>}
+
+          {settings.customRssUrls.length > 0 && (
+            <ul className="mt-3 space-y-1.5">
+              {settings.customRssUrls.map((url) => (
+                <li
+                  key={url}
+                  className="flex items-center justify-between gap-2 rounded-xl bg-slate-50 px-3 py-2 text-xs dark:bg-white/5"
+                >
+                  <span className="min-w-0 truncate text-slate-700 dark:text-slate-200">
+                    {url.replace(/^https?:\/\//, '')}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => onRemoveCustomRss(url)}
+                    aria-label="Remove RSS feed"
+                    className="shrink-0 text-slate-400 hover:text-rose-500"
+                  >
+                    <Trash2 className="h-3.5 w-3.5" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
 
         {/* Action Buttons */}
         <div className="grid grid-cols-2 gap-2.5 pt-1">

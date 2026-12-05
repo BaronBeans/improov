@@ -3,6 +3,8 @@ import { CURATED_IDEAS } from '../data/curatedIdeas';
 import { AppSettings, IdeaCard, StashCollection, TopicId, UserStats } from '../types';
 
 const STORAGE_KEY = 'improov_state_v1';
+const DAY_MS = 24 * 60 * 60 * 1000;
+const STALE_WINDOW_MS = 30 * DAY_MS;
 
 export function getTodayKey(): string {
   const now = new Date();
@@ -66,11 +68,19 @@ const DEFAULT_STATE: PersistedState = {
     readTodayIds: [],
     readTodayDate: getTodayKey(),
     totalReadIds: [],
+    seenAt: {},
+    savedAt: {},
+    reviewedAt: {},
   },
   settings: {
     theme: 'dark',
     enableLiveWiki: true,
+    enableDailyFeatured: true,
     enableLiveQuotes: true,
+    enableHackerNews: true,
+    enableRssFeeds: true,
+    enableFlashbacks: true,
+    customRssUrls: [],
     selectedTopics: [],
     dailyGoal: 5,
   },
@@ -82,7 +92,13 @@ function loadState(): PersistedState {
     if (!raw) return DEFAULT_STATE;
     const parsed = JSON.parse(raw) as Partial<PersistedState>;
     const today = getTodayKey();
-    const stats = { ...DEFAULT_STATE.stats, ...(parsed.stats || {}) };
+    const stats: UserStats = {
+      ...DEFAULT_STATE.stats,
+      ...(parsed.stats || {}),
+      seenAt: parsed.stats?.seenAt || {},
+      savedAt: parsed.stats?.savedAt || {},
+      reviewedAt: parsed.stats?.reviewedAt || {},
+    };
     if (stats.readTodayDate !== today) {
       stats.readTodayDate = today;
       stats.readTodayIds = [];
@@ -94,13 +110,26 @@ function loadState(): PersistedState {
           ? parsed.collections
           : DEFAULT_COLLECTIONS,
       customCards: parsed.customCards || [],
-      cachedLiveCards: (parsed.cachedLiveCards || []).slice(-80),
+      cachedLiveCards: (parsed.cachedLiveCards || []).slice(-120),
       stats,
-      settings: { ...DEFAULT_STATE.settings, ...(parsed.settings || {}) },
+      settings: {
+        ...DEFAULT_STATE.settings,
+        ...(parsed.settings || {}),
+        customRssUrls: parsed.settings?.customRssUrls || [],
+      },
     };
   } catch {
     return DEFAULT_STATE;
   }
+}
+
+function shuffle<T>(arr: T[]): T[] {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
 }
 
 export function useImproovStore() {
@@ -110,11 +139,10 @@ export function useImproovStore() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     } catch {
-      // Ignore quota errors gracefully
+      // Ignore storage quota errors gracefully
     }
   }, [state]);
 
-  // Apply theme class to document root
   useEffect(() => {
     const root = document.documentElement;
     if (state.settings.theme === 'dark') {
@@ -150,15 +178,23 @@ export function useImproovStore() {
 
   const likedIdSet = useMemo(() => new Set(state.likedIds), [state.likedIds]);
 
-  const cacheLiveCard = useCallback((card: IdeaCard) => {
+  const cacheLiveCards = useCallback((cards: IdeaCard[]) => {
+    if (cards.length === 0) return;
     setState((prev) => {
-      if (prev.cachedLiveCards.some((c) => c.id === card.id)) return prev;
+      const existing = new Set(prev.cachedLiveCards.map((c) => c.id));
+      const fresh = cards.filter((c) => !existing.has(c.id));
+      if (fresh.length === 0) return prev;
       return {
         ...prev,
-        cachedLiveCards: [...prev.cachedLiveCards.slice(-79), card],
+        cachedLiveCards: [...prev.cachedLiveCards, ...fresh].slice(-120),
       };
     });
   }, []);
+
+  const cacheLiveCard = useCallback(
+    (card: IdeaCard) => cacheLiveCards([card]),
+    [cacheLiveCards]
+  );
 
   const toggleLike = useCallback((ideaId: string) => {
     setState((prev) => {
@@ -173,9 +209,8 @@ export function useImproovStore() {
   }, []);
 
   const toggleSaveInCollection = useCallback((ideaId: string, collectionId: string) => {
-    setState((prev) => ({
-      ...prev,
-      collections: prev.collections.map((col) => {
+    setState((prev) => {
+      const nextCollections = prev.collections.map((col) => {
         if (col.id !== collectionId) return col;
         const exists = col.ideaIds.includes(ideaId);
         return {
@@ -184,28 +219,47 @@ export function useImproovStore() {
             ? col.ideaIds.filter((id) => id !== ideaId)
             : [ideaId, ...col.ideaIds],
         };
-      }),
-    }));
+      });
+      const isNowSaved = nextCollections.some((c) => c.ideaIds.includes(ideaId));
+      const nextSavedAt = { ...prev.stats.savedAt };
+      if (isNowSaved && !nextSavedAt[ideaId]) {
+        nextSavedAt[ideaId] = Date.now();
+      } else if (!isNowSaved) {
+        delete nextSavedAt[ideaId];
+      }
+      return {
+        ...prev,
+        collections: nextCollections,
+        stats: { ...prev.stats, savedAt: nextSavedAt },
+      };
+    });
   }, []);
 
   const quickToggleSave = useCallback((ideaId: string) => {
     setState((prev) => {
       const isSavedAnywhere = prev.collections.some((c) => c.ideaIds.includes(ideaId));
+      const nextSavedAt = { ...prev.stats.savedAt };
+
       if (isSavedAnywhere) {
+        delete nextSavedAt[ideaId];
         return {
           ...prev,
           collections: prev.collections.map((c) => ({
             ...c,
             ideaIds: c.ideaIds.filter((id) => id !== ideaId),
           })),
+          stats: { ...prev.stats, savedAt: nextSavedAt },
         };
       }
+
       const targetId = prev.collections[0]?.id;
+      nextSavedAt[ideaId] = Date.now();
       return {
         ...prev,
         collections: prev.collections.map((c) =>
           c.id === targetId ? { ...c, ideaIds: [ideaId, ...c.ideaIds] } : c
         ),
+        stats: { ...prev.stats, savedAt: nextSavedAt },
       };
     });
   }, []);
@@ -240,11 +294,12 @@ export function useImproovStore() {
   const addCustomCard = useCallback(
     (cardInput: Omit<IdeaCard, 'id' | 'sourceType' | 'createdAt' | 'readTimeSec'>) => {
       const words = `${cardInput.title} ${cardInput.body} ${cardInput.takeaway}`.split(/\s+/).length;
+      const now = Date.now();
       const newCard: IdeaCard = {
         ...cardInput,
-        id: `custom-${Date.now()}`,
+        id: `custom-${now}`,
         sourceType: 'custom',
-        createdAt: Date.now(),
+        createdAt: now,
         readTimeSec: Math.max(10, Math.round(words / 3.5)),
       };
       setState((prev) => ({
@@ -253,6 +308,10 @@ export function useImproovStore() {
         collections: prev.collections.map((c, idx) =>
           idx === 0 ? { ...c, ideaIds: [newCard.id, ...c.ideaIds] } : c
         ),
+        stats: {
+          ...prev.stats,
+          savedAt: { ...prev.stats.savedAt, [newCard.id]: now },
+        },
       }));
       return newCard;
     },
@@ -272,12 +331,20 @@ export function useImproovStore() {
 
   const markCardRead = useCallback((ideaId: string) => {
     setState((prev) => {
+      const now = Date.now();
       const today = getTodayKey();
       const yesterday = getYesterdayKey();
       const readToday =
         prev.stats.readTodayDate === today ? prev.stats.readTodayIds : [];
 
-      if (readToday.includes(ideaId)) return prev;
+      const nextSeenAt = { ...prev.stats.seenAt, [ideaId]: now };
+
+      if (readToday.includes(ideaId)) {
+        return {
+          ...prev,
+          stats: { ...prev.stats, seenAt: nextSeenAt },
+        };
+      }
 
       const nextReadToday = [...readToday, ideaId];
       const nextTotalRead = prev.stats.totalReadIds.includes(ideaId)
@@ -291,11 +358,7 @@ export function useImproovStore() {
         : [...prev.stats.activeDates.slice(-60), today];
 
       if (nextLastActive !== today) {
-        if (nextLastActive === yesterday) {
-          nextStreak = prev.stats.streakDays + 1;
-        } else {
-          nextStreak = 1;
-        }
+        nextStreak = nextLastActive === yesterday ? prev.stats.streakDays + 1 : 1;
         nextLastActive = today;
       }
 
@@ -309,10 +372,88 @@ export function useImproovStore() {
           streakDays: nextStreak,
           lastActiveDate: nextLastActive,
           activeDates: nextActiveDates,
+          seenAt: nextSeenAt,
         },
       };
     });
   }, []);
+
+  /** #4: Mark a spaced-repetition Stash Flashback as reviewed */
+  const markFlashbackReviewed = useCallback((ideaId: string) => {
+    setState((prev) => ({
+      ...prev,
+      stats: {
+        ...prev.stats,
+        reviewedAt: { ...prev.stats.reviewedAt, [ideaId]: Date.now() },
+      },
+    }));
+  }, []);
+
+  /**
+   * #4: Anti-staleness ranker — puts never-seen cards first, then cards unseen
+   * for 30+ days, and pushes recently-read cards to the bottom.
+   */
+  const rankFreshCards = useCallback(
+    (cards: IdeaCard[]): IdeaCard[] => {
+      const now = Date.now();
+      const unseen: IdeaCard[] = [];
+      const aged: IdeaCard[] = [];
+      const recent: IdeaCard[] = [];
+
+      for (const card of cards) {
+        const lastSeen = state.stats.seenAt[card.id];
+        if (!lastSeen) {
+          unseen.push(card);
+        } else if (now - lastSeen >= STALE_WINDOW_MS) {
+          aged.push(card);
+        } else {
+          recent.push(card);
+        }
+      }
+
+      // Sort recently-seen oldest-first so you never see the exact same card twice in a row
+      recent.sort(
+        (a, b) => (state.stats.seenAt[a.id] || 0) - (state.stats.seenAt[b.id] || 0)
+      );
+
+      return [...shuffle(unseen), ...shuffle(aged), ...recent];
+    },
+    [state.stats.seenAt]
+  );
+
+  /**
+   * #4: Spaced-repetition flashbacks — returns stashed cards due for recall
+   * (saved >= 2 days ago and not reviewed in the last 3 days).
+   */
+  const dueFlashbackCards = useMemo((): IdeaCard[] => {
+    if (!state.settings.enableFlashbacks) return [];
+    const now = Date.now();
+    const due: IdeaCard[] = [];
+
+    for (const id of savedIdeaIdSet) {
+      const card = allKnownCardsMap.get(id);
+      if (!card) continue;
+      const savedTs = state.stats.savedAt[id] || 0;
+      const reviewedTs = state.stats.reviewedAt[id] || 0;
+      const daysSinceSaved = Math.floor((now - savedTs) / DAY_MS);
+      const daysSinceReviewed = reviewedTs ? Math.floor((now - reviewedTs) / DAY_MS) : 999;
+
+      if (savedTs > 0 && daysSinceSaved >= 2 && daysSinceReviewed >= 3) {
+        due.push({
+          ...card,
+          flashbackLabel: `Stashed ${daysSinceSaved}d ago · Spaced Recall`,
+        });
+      }
+    }
+
+    return due.slice(0, 4);
+  }, [
+    state.settings.enableFlashbacks,
+    savedIdeaIdSet,
+    allKnownCardsMap,
+    state.stats.savedAt,
+    state.stats.reviewedAt,
+  ]);
 
   const updateSettings = useCallback((patch: Partial<AppSettings>) => {
     setState((prev) => ({
@@ -322,6 +463,37 @@ export function useImproovStore() {
         patch.dailyGoal !== undefined
           ? { ...prev.stats, dailyGoal: patch.dailyGoal }
           : prev.stats,
+    }));
+  }, []);
+
+  const addCustomRssUrl = useCallback((rawUrl: string): boolean => {
+    try {
+      const parsed = new URL(rawUrl.trim());
+      if (parsed.protocol !== 'https:') return false;
+      const normalized = parsed.toString();
+      setState((prev) => {
+        if (prev.settings.customRssUrls.includes(normalized)) return prev;
+        return {
+          ...prev,
+          settings: {
+            ...prev.settings,
+            customRssUrls: [...prev.settings.customRssUrls, normalized].slice(0, 10),
+          },
+        };
+      });
+      return true;
+    } catch {
+      return false;
+    }
+  }, []);
+
+  const removeCustomRssUrl = useCallback((url: string) => {
+    setState((prev) => ({
+      ...prev,
+      settings: {
+        ...prev.settings,
+        customRssUrls: prev.settings.customRssUrls.filter((u) => u !== url),
+      },
     }));
   }, []);
 
@@ -355,7 +527,9 @@ export function useImproovStore() {
     allKnownCardsMap,
     savedIdeaIdSet,
     likedIdSet,
+    dueFlashbackCards,
     cacheLiveCard,
+    cacheLiveCards,
     toggleLike,
     toggleSaveInCollection,
     quickToggleSave,
@@ -364,7 +538,11 @@ export function useImproovStore() {
     addCustomCard,
     deleteCustomCard,
     markCardRead,
+    markFlashbackReviewed,
+    rankFreshCards,
     updateSettings,
+    addCustomRssUrl,
+    removeCustomRssUrl,
     toggleTopicFilter,
     exportBackup,
   };

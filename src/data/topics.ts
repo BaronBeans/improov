@@ -2,6 +2,28 @@ import { TopicId, TopicMeta } from '../types';
 
 export const TOPICS: TopicMeta[] = [
   {
+    id: 'daily-pack',
+    label: "Today's Morning Pack",
+    shortLabel: 'Morning Pack',
+    emoji: '☀️',
+    accentFrom: '#fbbf24',
+    accentTo: '#f97316',
+    badgeClass: 'bg-amber-400/20 text-amber-300 border-amber-400/35',
+    glowColor: 'rgba(251, 191, 36, 0.22)',
+    description: 'Auto-distilled daily pack refreshed every morning.',
+  },
+  {
+    id: 'essays',
+    label: 'Essays & Blogs',
+    shortLabel: 'Essays',
+    emoji: '📰',
+    accentFrom: '#f97316',
+    accentTo: '#ef4444',
+    badgeClass: 'bg-orange-500/15 text-orange-300 border-orange-400/25',
+    glowColor: 'rgba(249, 115, 22, 0.18)',
+    description: 'Curated blogs, Substack RSS feeds & Hacker News gems.',
+  },
+  {
     id: 'mental-models',
     label: 'Mental Models',
     shortLabel: 'Models',
@@ -120,7 +142,7 @@ export const TOPICS: TopicMeta[] = [
     accentTo: '#a855f7',
     badgeClass: 'bg-fuchsia-500/15 text-fuchsia-300 border-fuchsia-400/25',
     glowColor: 'rgba(244, 114, 182, 0.18)',
-    description: 'Distilled wisdom from thinkers, writers, and builders.',
+    description: 'Distilled wisdom from Wikiquote, thinkers, and builders.',
   },
 ];
 

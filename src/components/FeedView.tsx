@@ -22,6 +22,7 @@ interface FeedViewProps {
   onCardViewed: (id: string) => void;
   onNeedMoreCards: () => void;
   onShuffleFeed: () => void;
+  onMarkFlashbackReviewed?: (id: string) => void;
   initialFocusCardId?: string | null;
   onClearInitialFocus?: () => void;
 }
@@ -44,6 +45,7 @@ export const FeedView: React.FC<FeedViewProps> = ({
   onCardViewed,
   onNeedMoreCards,
   onShuffleFeed,
+  onMarkFlashbackReviewed,
   initialFocusCardId,
   onClearInitialFocus,
 }) => {
@@ -221,6 +223,7 @@ export const FeedView: React.FC<FeedViewProps> = ({
               if (idx >= cards.length - 2) onNeedMoreCards();
               scrollToIndex(idx + 1);
             }}
+            onMarkFlashbackReviewed={() => onMarkFlashbackReviewed?.(card.id)}
           />
         ))}
 

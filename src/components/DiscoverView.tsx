@@ -1,10 +1,12 @@
 import React, { useMemo, useState } from 'react';
-import { ArrowRight, Plus, Search, Sparkles, X } from 'lucide-react';
+import { ArrowRight, Plus, Search, Sparkles, Sun, X } from 'lucide-react';
 import { TOPICS, TOPIC_MAP } from '../data/topics';
-import { IdeaCard, TopicId } from '../types';
+import { DailyPackData, IdeaCard, TopicId } from '../types';
 
 interface DiscoverViewProps {
   allCards: IdeaCard[];
+  morningPack: DailyPackData | null;
+  onStartMorningPack: () => void;
   onSelectTopic: (topicId: TopicId) => void;
   onOpenCardInFeed: (cardId: string) => void;
   onOpenCreateModal: () => void;
@@ -14,6 +16,8 @@ interface DiscoverViewProps {
 
 export const DiscoverView: React.FC<DiscoverViewProps> = ({
   allCards,
+  morningPack,
+  onStartMorningPack,
   onSelectTopic,
   onOpenCardInFeed,
   onOpenCreateModal,
@@ -45,13 +49,13 @@ export const DiscoverView: React.FC<DiscoverViewProps> = ({
   return (
     <div className="no-scrollbar h-full overflow-y-auto px-4 pt-safe pb-24 sm:px-6">
       <div className="pt-3 pb-4">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-2">
           <div>
             <h1 className="font-display text-2xl font-bold text-slate-900 dark:text-white">
               Discover
             </h1>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Curated mental models, philosophy, science &amp; live Wikipedia
+              Morning Pack, RSS essays, Wikimedia daily &amp; curated models
             </p>
           </div>
           <button
@@ -127,22 +131,47 @@ export const DiscoverView: React.FC<DiscoverViewProps> = ({
         </div>
       ) : (
         <>
-          {/* Live Discovery Banner */}
-          <div className="mb-5 overflow-hidden rounded-3xl border border-amber-400/30 bg-gradient-to-br from-amber-500/15 via-orange-500/10 to-violet-500/15 p-4">
-            <div className="flex items-start justify-between gap-3">
-              <div>
-                <div className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-300">
-                  <Sparkles className="h-3.5 w-3.5" />
-                  100% Free Live Stream
+          {/* #3: Today's Morning Pack Card */}
+          {morningPack && morningPack.cards.length > 0 && (
+            <div className="mb-4 overflow-hidden rounded-3xl border border-amber-400/40 bg-gradient-to-br from-amber-400/20 via-orange-500/12 to-rose-500/10 p-4">
+              <div className="flex items-center justify-between gap-2">
+                <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-300">
+                  <Sun className="h-3.5 w-3.5" />
+                  Morning Pack · {morningPack.date}
                 </div>
-                <h2 className="mt-1 font-display text-lg font-bold text-slate-900 dark:text-white">
-                  Pull Fresh Wikipedia &amp; Quote Cards
-                </h2>
-                <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-                  Instantly mix brand-new educational discoveries into your vertical feed—no account or subscription needed.
-                </p>
+                <span className="rounded-full bg-amber-400/20 px-2 py-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-200">
+                  {morningPack.cards.length} fresh cards
+                </span>
               </div>
+              <h2 className="mt-1.5 font-display text-lg font-bold text-slate-900 dark:text-white">
+                Today’s Auto-Distilled Pack
+              </h2>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+                Refreshed daily via GitHub Actions from Wikimedia Featured, top essays, and blogs—cached offline for instant scrolling.
+              </p>
+              <button
+                type="button"
+                onClick={onStartMorningPack}
+                className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-4 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-300 active:scale-95"
+              >
+                <Sun className="h-3.5 w-3.5" />
+                Read Today’s Pack
+              </button>
             </div>
+          )}
+
+          {/* #1 & #2 Live Stream Banner */}
+          <div className="mb-5 overflow-hidden rounded-3xl border border-indigo-400/25 bg-gradient-to-br from-indigo-500/12 via-cyan-500/8 to-violet-500/12 p-4">
+            <div className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-300">
+              <Sparkles className="h-3.5 w-3.5" />
+              Live Multi-Source Stream
+            </div>
+            <h2 className="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
+              Pull Wikimedia Daily, HN, Wikiquote &amp; RSS
+            </h2>
+            <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+              Mix today’s Featured Wikipedia, On This Day history, Hacker News essays, and RSS blogs straight into your feed.
+            </p>
             <button
               type="button"
               onClick={onFetchLivePack}
@@ -150,7 +179,7 @@ export const DiscoverView: React.FC<DiscoverViewProps> = ({
               className="mt-3 inline-flex items-center gap-2 rounded-full bg-slate-900 px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800 active:scale-95 disabled:opacity-60 dark:bg-white dark:text-slate-950"
             >
               <Sparkles className="h-3.5 w-3.5" />
-              {isFetchingLive ? 'Pulling fresh cards…' : 'Load 3 Fresh Live Ideas'}
+              {isFetchingLive ? 'Pulling fresh cards…' : 'Load Fresh Live Mix'}
             </button>
           </div>
 
