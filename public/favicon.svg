@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131926"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Subtle outer glow ring -->
+  <rect x="20" y="20" width="472" height="472" rx="96" fill="none" stroke="url(#gold)" stroke-opacity="0.22" stroke-width="6"/>
+  <!-- Stylized upward spark / stacked cards mark -->
+  <rect x="140" y="300" width="232" height="52" rx="26" fill="url(#gold)" opacity="0.32"/>
+  <rect x="164" y="226" width="184" height="52" rx="26" fill="url(#gold)" opacity="0.62"/>
+  <path d="M256 108 L302 184 L276 184 L276 206 L236 206 L236 184 L210 184 Z" fill="url(#gold)"/>
+  <circle cx="256" cy="108" r="14" fill="#fef3c7"/>
+</svg>
