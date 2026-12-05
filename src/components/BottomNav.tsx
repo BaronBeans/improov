@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bookmark, Compass, Layers, User } from 'lucide-react';
+import { Bookmark, CalendarClock, Compass, Layers, User } from 'lucide-react';
 import { ActiveTab } from '../types';
 
 interface BottomNavProps {
@@ -20,14 +20,15 @@ export const BottomNav: React.FC<BottomNavProps> = ({
     badge?: number;
   }> = [
     { id: 'feed', label: 'Feed', icon: Layers },
+    { id: 'on-this-day', label: 'On This Day', icon: CalendarClock },
     { id: 'discover', label: 'Discover', icon: Compass },
     { id: 'stash', label: 'Stash', icon: Bookmark, badge: savedCount },
     { id: 'profile', label: 'Progress', icon: User },
   ];
 
   return (
-    <nav className="pb-safe z-30 shrink-0 border-t border-slate-200/80 bg-white/90 px-2 pt-2 backdrop-blur-xl dark:border-white/10 dark:bg-[#0e121b]/92">
-      <div className="mx-auto grid max-w-md grid-cols-4 gap-1">
+    <nav className="pb-safe z-30 shrink-0 border-t border-slate-200/80 bg-white/90 px-1.5 pt-2 backdrop-blur-xl dark:border-white/10 dark:bg-[#0e121b]/92">
+      <div className="mx-auto grid max-w-md grid-cols-5 gap-0.5">
         {items.map((item) => {
           const Icon = item.icon;
           const active = activeTab === item.id;
@@ -50,7 +51,9 @@ export const BottomNav: React.FC<BottomNavProps> = ({
                   </span>
                 )}
               </div>
-              <span className="text-[10px] font-semibold">{item.label}</span>
+              <span className="whitespace-nowrap text-[9.5px] font-semibold leading-tight">
+                {item.label}
+              </span>
             </button>
           );
         })}

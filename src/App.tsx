@@ -4,6 +4,7 @@ import { CollectionPickerModal } from './components/CollectionPickerModal';
 import { CreateCardModal } from './components/CreateCardModal';
 import { DiscoverView } from './components/DiscoverView';
 import { FeedView } from './components/FeedView';
+import { OnThisDayView } from './components/OnThisDayView';
 import { ProfileView } from './components/ProfileView';
 import { StashView } from './components/StashView';
 import { CURATED_IDEAS } from './data/curatedIdeas';
@@ -14,6 +15,7 @@ import {
   fetchLiveQuoteCard,
   fetchLiveWikipediaCard,
   fetchMorningPack,
+  fetchOnThisDayCards,
   fetchRssCards,
   fetchWikimediaDailyCards,
 } from './services/liveFeeds';
@@ -65,6 +67,8 @@ export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>('feed');
   const [activeTopicFilter, setActiveTopicFilter] = useState<TopicId | null>(null);
   const [morningPack, setMorningPack] = useState<DailyPackData | null>(null);
+  const [onThisDayCards, setOnThisDayCards] = useState<IdeaCard[]>([]);
+  const [isLoadingOtd, setIsLoadingOtd] = useState(false);
   const [feedCards, setFeedCards] = useState<IdeaCard[]>(() =>
     interleaveFlashbacks(
       rankFreshCards([
@@ -187,6 +191,26 @@ export function App() {
       setIsLoadingMore(false);
     }
   }, [feedCards, pullLiveBatch, rankFreshCards]);
+
+  const loadOnThisDay = useCallback(async () => {
+    setIsLoadingOtd(true);
+    try {
+      const cards = await fetchOnThisDayCards();
+      if (cards.length > 0) {
+        setOnThisDayCards(cards);
+        cacheLiveCards(cards);
+      }
+    } finally {
+      setIsLoadingOtd(false);
+    }
+  }, [cacheLiveCards]);
+
+  // Fetch On This Day cards when switching to the tab (or prefetch once on mount)
+  useEffect(() => {
+    if (activeTab === 'on-this-day' && onThisDayCards.length === 0 && !isLoadingOtd) {
+      loadOnThisDay();
+    }
+  }, [activeTab, onThisDayCards.length, isLoadingOtd, loadOnThisDay]);
 
   // Initial background hydration: #3 Morning Pack + #1/#2 fresh live cards
   useEffect(() => {
@@ -428,6 +452,26 @@ export function App() {
               onMarkFlashbackReviewed={handleMarkFlashbackReviewed}
               initialFocusCardId={focusCardId}
               onClearInitialFocus={() => setFocusCardId(null)}
+            />
+          )}
+
+          {activeTab === 'on-this-day' && (
+            <OnThisDayView
+              cards={onThisDayCards}
+              isLoading={isLoadingOtd}
+              isOffline={isOffline}
+              likedIdSet={likedIdSet}
+              savedIdeaIdSet={savedIdeaIdSet}
+              onToggleLike={toggleLike}
+              onQuickSave={(id) => {
+                const wasSaved = savedIdeaIdSet.has(id);
+                quickToggleSave(id);
+                showToast(wasSaved ? 'Removed from Stash' : 'Saved to Stash 🔖');
+              }}
+              onOpenStashPicker={(card) => setPickerCard(card)}
+              onShare={handleShare}
+              onCardViewed={markCardRead}
+              onReload={loadOnThisDay}
             />
           )}
 

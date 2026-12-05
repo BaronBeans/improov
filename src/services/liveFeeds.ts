@@ -111,14 +111,16 @@ interface WikiSummaryResponse {
   type?: string;
 }
 
+interface WikimediaOnThisDayEvent {
+  text: string;
+  year: number;
+  pages?: WikiSummaryResponse[];
+}
+
 interface WikimediaFeaturedResponse {
   tfa?: WikiSummaryResponse;
   mostread?: { articles?: WikiSummaryResponse[] };
-  onthisday?: Array<{
-    text: string;
-    year: number;
-    pages?: WikiSummaryResponse[];
-  }>;
+  onthisday?: WikimediaOnThisDayEvent[];
 }
 
 interface HnHit {
@@ -196,40 +198,8 @@ export async function fetchWikimediaDailyCards(
       }
     }
 
-    // 2. On This Day in History (pick 1 fascinating event with a linked page)
-    if (data.onthisday && data.onthisday.length > 0) {
-      const candidates = data.onthisday.filter(
-        (ev) => ev.text && ev.text.length > 45 && ev.pages && ev.pages.length > 0
-      );
-      if (candidates.length > 0) {
-        const pick = candidates[Math.floor(Math.random() * candidates.length)];
-        const page = pick.pages![0];
-        const id = `wiki-otd-${yyyy}-${mm}-${dd}-${pick.year}`;
-        if (!seenIds.has(id)) {
-          const extraContext = page?.extract
-            ? ` ${trimToConciseSummary(page.extract, 180)}`
-            : '';
-          const body = `${pick.text}.${extraContext}`.replace(/\.\./g, '.');
-          cards.push({
-            id,
-            topic: 'history',
-            title: `On This Day (${pick.year}): ${page?.title || 'Turning Point'}`,
-            body,
-            takeaway: `History happened on this exact date in ${pick.year}. Perspective across centuries shrinks today’s noise.`,
-            author: 'Wikimedia On This Day',
-            sourceTitle: `On This Day · ${mm}/${dd}`,
-            sourceUrl:
-              page?.content_urls?.mobile?.page || page?.content_urls?.desktop?.page,
-            sourceType: 'wikimedia-daily',
-            readTimeSec: 20,
-            imageUrl: page?.thumbnail?.source,
-            createdAt: Date.now(),
-          });
-        }
-      }
-    }
-
-    // 3. Trending Educational Article (skip Main_Page / Deaths_in_*)
+    // 2. Trending Educational Article (skip Main_Page / Deaths_in_*)
+    // Note: "On This Day" now has its own dedicated tab via fetchOnThisDayCards().
     if (data.mostread?.articles && data.mostread.articles.length > 0) {
       const good = data.mostread.articles.filter(
         (a) =>
@@ -525,6 +495,93 @@ export async function fetchRssCards(
   } catch {
     return [];
   }
+}
+
+/**
+ * Dedicated Wikimedia "On This Day" feed for the On This Day tab.
+ * Fetches curated historical milestones for the given month/day (defaults to today)
+ * and caches them in localStorage per MM-DD so it works offline too.
+ */
+export async function fetchOnThisDayCards(
+  month?: number,
+  day?: number
+): Promise<IdeaCard[]> {
+  const now = new Date();
+  const m = month ?? now.getMonth() + 1;
+  const d = day ?? now.getDate();
+  const mm = String(m).padStart(2, '0');
+  const dd = String(d).padStart(2, '0');
+  const cacheKey = `improov_otd_${mm}_${dd}`;
+
+  // Try live fetch first; fall back to localStorage cache if offline
+  try {
+    const url = `https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/${mm}/${dd}`;
+    const res = await fetchWithTimeout(url, 6500);
+    if (res.ok) {
+      const data: { selected?: WikimediaOnThisDayEvent[] } = await res.json();
+      const events = (data.selected || []).filter(
+        (ev) => ev.text && ev.text.length > 35 && ev.pages && ev.pages.length > 0
+      );
+
+      const dateLabel = new Date(2000, m - 1, d).toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+      });
+
+      const cards: IdeaCard[] = events.slice(0, 18).map((ev, idx) => {
+        const page = ev.pages![0];
+        const yearLabel = ev.year < 0 ? `${Math.abs(ev.year)} BC` : String(ev.year);
+        const extraContext = page?.extract
+          ? ` ${trimToConciseSummary(page.extract, 200)}`
+          : '';
+        const body = `${ev.text}.${extraContext}`.replace(/\.\./g, '.').trim();
+        const takeaway = page?.description
+          ? `${yearLabel} · ${
+              page.description.charAt(0).toUpperCase() + page.description.slice(1)
+            }.`
+          : `Occurred on ${dateLabel}, ${yearLabel}. Zooming out across centuries puts today in perspective.`;
+
+        return {
+          id: `otd-${mm}-${dd}-${ev.year}-${idx}`,
+          topic: 'history',
+          title: `${yearLabel}: ${page?.title || 'Historical Milestone'}`,
+          body,
+          takeaway,
+          author: 'Wikimedia On This Day',
+          sourceTitle: `On This Day · ${dateLabel}, ${yearLabel}`,
+          sourceUrl:
+            page?.content_urls?.mobile?.page || page?.content_urls?.desktop?.page,
+          sourceType: 'wikimedia-daily',
+          readTimeSec: Math.max(15, Math.round(body.split(' ').length / 3.5)),
+          imageUrl: page?.thumbnail?.source,
+          createdAt: Date.now(),
+        };
+      });
+
+      if (cards.length > 0) {
+        try {
+          localStorage.setItem(cacheKey, JSON.stringify(cards));
+        } catch {
+          // ignore quota errors
+        }
+        return cards;
+      }
+    }
+  } catch {
+    // Fall through to cached copy
+  }
+
+  try {
+    const cached = localStorage.getItem(cacheKey);
+    if (cached) {
+      const parsed = JSON.parse(cached) as IdeaCard[];
+      if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+    }
+  } catch {
+    // ignore
+  }
+
+  return [];
 }
 
 /**

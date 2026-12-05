@@ -98,4 +98,4 @@ export interface AppSettings {
   dailyGoal: number;
 }
 
-export type ActiveTab = 'feed' | 'discover' | 'stash' | 'profile';
+export type ActiveTab = 'feed' | 'on-this-day' | 'discover' | 'stash' | 'profile';
