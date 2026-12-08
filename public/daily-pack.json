@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T18:39:52.948Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T17:47:08.551Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-07-tfa",
+      "id": "mp-2026-12-08-tfa",
       "topic": "daily-pack",
-      "title": "Map",
-      "body": "In cartography, a map is a representation or abstraction of geographic reality. Maps are used for a wide range of purposes, including navigation, scientific research, governance, and warfare.",
-      "bullets": [
-        "A common use is route planning, which enables users to find their way to their destination.",
-        "Specialized maps called charts are used for nautical navigation and aviation."
-      ],
-      "takeaway": "Today's Featured Knowledge: Symbolic depiction of spatial relationships.",
+      "title": "Hilda_Dajč",
+      "body": "Hilda Dajč was a Yugoslav Jewish student and Holocaust victim. Her letters from the Sajmište concentration camp are effectively the only surviving documents written by Jewish prisoners held there, and represent one of the few surviving first-person accounts from German-occupied Serbia during the Holocaust.",
+      "takeaway": "Today's Featured Knowledge: Yugoslav Jewish diarist and Holocaust victim (1922–1942).",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-07)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Map",
-      "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/World_Map_1689.JPG/960px-World_Map_1689.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1796668792947
-    },
-    {
-      "id": "mp-2026-12-07-otd-2015",
-      "topic": "daily-pack",
-      "title": "On This Day (2015): JAXA",
-      "body": "The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.. The Japan Aerospace Exploration Agency (JAXA) is the operator of the Japanese space program and Japan's national aeronautics research agency.",
-      "takeaway": "A defining moment from 2015 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/07)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/JAXA",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-08)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D",
       "sourceType": "morning-pack",
       "readTimeSec": 16,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jaxa_logo.svg/330px-Jaxa_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1796668792948
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/b4/Hilda_Dajc_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1796752028550
     },
     {
-      "id": "mp-2026-12-07-rss-ron-johnson-building-the-apple-store",
+      "id": "mp-2026-12-08-otd-2024",
+      "topic": "daily-pack",
+      "title": "On This Day (2024): Syrian_civil_war",
+      "body": "The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.. The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protes",
+      "bullets": [
+        "The Assad regime responded to the protests with lethal force, which led to a series of defections, the emergence of armed opposition groups,",
+        "The war lasted almost 14 years and culminated in the fall of the Assad regime in December 2024."
+      ],
+      "takeaway": "A defining moment from 2024 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/08)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war",
+      "sourceType": "morning-pack",
+      "readTimeSec": 18,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bombed_out_vehicles_Aleppo.jpg/330px-Bombed_out_vehicles_Aleppo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1796752028550
+    },
+    {
+      "id": "mp-2026-12-08-rss-ron-johnson-building-the-apple-store",
       "topic": "daily-pack",
       "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
       "body": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table.",
@@ -50,38 +50,39 @@
       "sourceUrl": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1796668792948
+      "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
+      "createdAt": 1796752028550
     },
     {
-      "id": "mp-2026-12-07-rss-the-roots-weaver",
+      "id": "mp-2026-12-08-rss-the-whole-of-capitalism",
       "topic": "daily-pack",
-      "title": "The roots weaver",
-      "body": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon",
+      "title": "The whole of capitalism",
+      "body": "The economic order that made the modern world is as much Asian as European.",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Aeon Video",
+      "author": "Sven Beckert",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+      "sourceUrl": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/2ed816b8-087e-4c3c-ab9d-337b893aca8d/the-roots-weaver-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1796668792948
+      "imageUrl": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1796752028550
     },
     {
-      "id": "mp-2026-12-07-rss-the-neuroscience-of-how-gaslighting-",
+      "id": "mp-2026-12-08-rss-your-daydreams-are-stranger-than-you",
       "topic": "daily-pack",
-      "title": "The neuroscience of how gaslighting makes you doubt your own mind",
-      "body": "Freudian theories are rich but unscientific.",
+      "title": "Your daydreams are stranger than you think",
+      "body": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Willis Klein",
+      "author": "Jennifer M Windt & Manuela Kirberg",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+      "sourceUrl": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/5c0e5a98-ef85-4e1b-b66a-93ade11ff056/sz-alamy-hcd82w.jpg?top=109&left=0&cropWidth=2080&cropHeight=1170&width=1200&quality=75&format=auto",
-      "createdAt": 1796668792948
+      "imageUrl": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "createdAt": 1796752028551
     },
     {
-      "id": "mp-2026-12-07-rss-what-can-we-learn-from-the-absurdity",
+      "id": "mp-2026-12-08-rss-what-can-we-learn-from-the-absurdity",
       "topic": "daily-pack",
       "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
       "body": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.",
@@ -92,34 +93,38 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
-      "createdAt": 1796668792948
+      "createdAt": 1796752028551
     },
     {
-      "id": "mp-2026-12-07-rss-consciousness-calling-how-the-teleph",
+      "id": "mp-2026-12-08-rss-the-bird-that-is-your-life-the-song-",
       "topic": "daily-pack",
-      "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
-      "body": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human. Every great writer, in telling the story of any one thing, tells the story of everything — of how things connect to make a world.",
+      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+      "body": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not easy knowing whether or not how you spend your time and mind and love is worthy of the improbable fact that you, against the vastly",
+      "bullets": [
+        "And yet to the unnerving question pulsating beneath everything — Why you?",
+        "— the only answer is your life, lived."
+      ],
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
       "sourceType": "morning-pack",
-      "readTimeSec": 24,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/telephone_gleick.jpg?fit=320%2C464&amp;ssl=1",
-      "createdAt": 1796668792948
+      "readTimeSec": 26,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/04/ogden_notknowing.jpg?fit=320%2C494&amp;ssl=1",
+      "createdAt": 1796752028551
     },
     {
-      "id": "mp-2026-12-07-hn-50795676",
+      "id": "mp-2026-12-08-hn-50800677",
       "topic": "daily-pack",
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "body": "A standout essay from materia-ui. com currently resonating on Hacker News with 552 points and 113 community reflections.",
-      "takeaway": "Explore the original piece on materia-ui.com or Stash it for your next deep-work break.",
-      "author": "harmoni-pet",
-      "sourceTitle": "Morning Pack · HN (materia-ui.com)",
-      "sourceUrl": "https://www.materia-ui.com/",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "body": "A standout essay from openwall. com currently resonating on Hacker News with 730 points and 167 community reflections.",
+      "takeaway": "Explore the original piece on openwall.com or Stash it for your next deep-work break.",
+      "author": "acossta",
+      "sourceTitle": "Morning Pack · HN (openwall.com)",
+      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1796668792948
+      "createdAt": 1796752028551
     }
   ]
 }
