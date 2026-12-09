@@ -1,42 +1,38 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T17:47:08.551Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T20:06:56.540Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-08-tfa",
+      "id": "mp-2026-12-09-tfa",
       "topic": "daily-pack",
-      "title": "Hilda_Dajč",
-      "body": "Hilda Dajč was a Yugoslav Jewish student and Holocaust victim. Her letters from the Sajmište concentration camp are effectively the only surviving documents written by Jewish prisoners held there, and represent one of the few surviving first-person accounts from German-occupied Serbia during the Holocaust.",
-      "takeaway": "Today's Featured Knowledge: Yugoslav Jewish diarist and Holocaust victim (1922–1942).",
+      "title": "Sicilian_Baroque",
+      "body": "Sicilian Baroque is the distinctive form of Baroque architecture which evolved on the island of Sicily, off the southern coast of Italy, in the 17th and 18th centuries, when it was part of the Spanish Empire. The style is recognisable not only by its typical Baroque curves and flourishes, but also by distinctive grinni",
+      "takeaway": "Today's Featured Knowledge: Baroque architectural style from Sicily.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-08)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D",
-      "sourceType": "morning-pack",
-      "readTimeSec": 16,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/b/b4/Hilda_Dajc_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1796752028550
-    },
-    {
-      "id": "mp-2026-12-08-otd-2024",
-      "topic": "daily-pack",
-      "title": "On This Day (2024): Syrian_civil_war",
-      "body": "The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.. The Syrian civil war was an armed conflict that began with the Syrian revolution in March 2011, when popular discontent with the Ba'athist regime ruled by Bashar al-Assad triggered large-scale protes",
-      "bullets": [
-        "The Assad regime responded to the protests with lethal force, which led to a series of defections, the emergence of armed opposition groups,",
-        "The war lasted almost 14 years and culminated in the fall of the Assad regime in December 2024."
-      ],
-      "takeaway": "A defining moment from 2024 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/08)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Syrian_civil_war",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-09)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sicilian_Baroque",
       "sourceType": "morning-pack",
       "readTimeSec": 18,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Bombed_out_vehicles_Aleppo.jpg/330px-Bombed_out_vehicles_Aleppo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1796752028550
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Catania%2C_Basilica_Collegiata_-_panoramio.jpg/960px-Catania%2C_Basilica_Collegiata_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1796846816540
     },
     {
-      "id": "mp-2026-12-08-rss-ron-johnson-building-the-apple-store",
+      "id": "mp-2026-12-09-otd-2022",
+      "topic": "daily-pack",
+      "title": "On This Day (2022): Member_of_the_European_Parliament",
+      "body": "Members of the European Parliament, including Vice President Eva Kaili (pictured), and their associates were arrested in connection with the Qatar corruption scandal.. A member of the European Parliament (MEP) is a person who has been elected to serve as a popular representative in the European Parliament.",
+      "takeaway": "A defining moment from 2022 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/09)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Member_of_the_European_Parliament",
+      "sourceType": "morning-pack",
+      "readTimeSec": 17,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/330px-Flag_of_Europe.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1796846816540
+    },
+    {
+      "id": "mp-2026-12-09-rss-ron-johnson-building-the-apple-store",
       "topic": "daily-pack",
       "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
       "body": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table.",
@@ -51,52 +47,52 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
-      "createdAt": 1796752028550
+      "createdAt": 1796846816540
     },
     {
-      "id": "mp-2026-12-08-rss-the-whole-of-capitalism",
+      "id": "mp-2026-12-09-rss-the-mystery-of-green-arabia-",
       "topic": "daily-pack",
-      "title": "The whole of capitalism",
-      "body": "The economic order that made the modern world is as much Asian as European.",
+      "title": "The mystery of ‘Green Arabia’",
+      "body": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Sven Beckert",
+      "author": "Aeon Video",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "sourceUrl": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1796752028550
+      "imageUrl": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1796846816540
     },
     {
-      "id": "mp-2026-12-08-rss-your-daydreams-are-stranger-than-you",
+      "id": "mp-2026-12-09-rss-karl-ove-knausg-rd-writing-for-mysel",
       "topic": "daily-pack",
-      "title": "Your daydreams are stranger than you think",
-      "body": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
+      "title": "Karl Ove Knausgård: writing for myself",
+      "body": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Jennifer M Windt & Manuela Kirberg",
+      "author": "Psyche Video",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+      "sourceUrl": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/7916a720-c30c-4221-a2e9-5b09cc0fb7c0/sz-2012-10-14t120000z_1695068494_gm1e8ae0urd01_rtrmadp_3_space-shuttle.jpg?top=133&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1796752028551
+      "imageUrl": "https://images.aeonmedia.co/images/c27861c2-441e-4000-b58b-13342aff0a68/karl-ove-knausgard-writing-for-myself-landscape-1-v2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "createdAt": 1796846816540
     },
     {
-      "id": "mp-2026-12-08-rss-what-can-we-learn-from-the-absurdity",
+      "id": "mp-2026-12-09-rss-ai-comes-for-quantum-field-theory-pa",
       "topic": "daily-pack",
-      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-      "body": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "body": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
       "takeaway": "Distilled from Morning Pack · Quanta Magazine. Tap \"Read\" to dive into the original piece.",
-      "author": "Stephen Ornes",
+      "author": "Charlie Wood",
       "sourceTitle": "Morning Pack · Quanta Magazine",
-      "sourceUrl": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "sourceUrl": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
-      "createdAt": 1796752028551
+      "readTimeSec": 16,
+      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
+      "createdAt": 1796846816540
     },
     {
-      "id": "mp-2026-12-08-rss-the-bird-that-is-your-life-the-song-",
+      "id": "mp-2026-12-09-rss-the-bird-that-is-your-life-the-song-",
       "topic": "daily-pack",
       "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
       "body": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not easy knowing whether or not how you spend your time and mind and love is worthy of the improbable fact that you, against the vastly",
@@ -111,20 +107,20 @@
       "sourceType": "morning-pack",
       "readTimeSec": 26,
       "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/04/ogden_notknowing.jpg?fit=320%2C494&amp;ssl=1",
-      "createdAt": 1796752028551
+      "createdAt": 1796846816540
     },
     {
-      "id": "mp-2026-12-08-hn-50800677",
+      "id": "mp-2026-12-09-hn-50810966",
       "topic": "daily-pack",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "body": "A standout essay from openwall. com currently resonating on Hacker News with 730 points and 167 community reflections.",
-      "takeaway": "Explore the original piece on openwall.com or Stash it for your next deep-work break.",
-      "author": "acossta",
-      "sourceTitle": "Morning Pack · HN (openwall.com)",
-      "sourceUrl": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title": "Nano Banana 3",
+      "body": "A standout essay from blog. google currently resonating on Hacker News with 1267 points and 580 community reflections.",
+      "takeaway": "Explore the original piece on blog.google or Stash it for your next deep-work break.",
+      "author": "ollin",
+      "sourceTitle": "Morning Pack · HN (blog.google)",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1796752028551
+      "createdAt": 1796846816540
     }
   ]
 }
