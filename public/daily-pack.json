@@ -1,42 +1,41 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T22:57:48.546Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T21:42:19.850Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-11-tfa",
+      "id": "mp-2026-12-12-tfa",
       "topic": "daily-pack",
-      "title": "Robert_de_Chesney",
-      "body": "Robert de Chesney was a twelfth-century English Bishop of Lincoln. He was the brother of an important royal official, William de Chesney, and the uncle of Gilbert Foliot, who was successively Bishop of Hereford and Bishop of London.",
-      "takeaway": "Today's Featured Knowledge: 12th-century bishop of Lincoln.",
-      "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-11)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Robert_de_Chesney",
-      "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Robert_de_Chesney%2C_bishop_of_Lincoln_-_seal%2C_1152.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1797029868546
-    },
-    {
-      "id": "mp-2026-12-11-otd-2024",
-      "topic": "daily-pack",
-      "title": "On This Day (2024): Murder_of_Sara_Sharif",
-      "body": "Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.. Sara Sharif, aged 10, was murdered by her father Urfan Sharif and stepmother Beinash Batool on 8 August 2023.",
+      "title": "Hurricane_Frances",
+      "body": "Hurricane Frances was a deadly and destructive tropical cyclone that affected the U. state of Florida in 2004.",
       "bullets": [
-        "Her body was discovered in her family's residence in Woking, Surrey, England, two days later.",
-        "An autopsy revealed that she had been regularly and severely abused."
+        "Frances also struck the Bahamas and other portions of the Southeastern United States.",
+        "A Cape Verde hurricane, it formed from a tropical wave over the Atlantic Ocean, and was the second of four Atlantic hurricanes to have forme"
       ],
-      "takeaway": "A defining moment from 2024 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/11)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Murder_of_Sara_Sharif",
+      "takeaway": "Today's Featured Knowledge: Category 4 Atlantic hurricane in 2004.",
+      "author": "Wikipedia Featured",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-12)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Frances",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/d/de/Sara_Sharif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1797029868546
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Frances_2004-08-31_1755Z.jpg/960px-Frances_2004-08-31_1755Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797111739850
     },
     {
-      "id": "mp-2026-12-11-rss-ron-johnson-building-the-apple-store",
+      "id": "mp-2026-12-12-otd-2012",
+      "topic": "daily-pack",
+      "title": "On This Day (2012): Kwangmyŏngsŏng-3_Unit_2",
+      "body": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.. Kwangmyŏngsŏng-3 Unit 2 was the first satellite successfully launched from North Korea, an Earth observation spacecraft that was launched on 12 December 2012, 00:49 UTC, in order to replace the original Kwangmyŏngsŏng-3,",
+      "takeaway": "A defining moment from 2012 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/12)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2",
+      "sourceType": "morning-pack",
+      "readTimeSec": 17,
+      "createdAt": 1797111739850
+    },
+    {
+      "id": "mp-2026-12-12-rss-ron-johnson-building-the-apple-store",
       "topic": "daily-pack",
       "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
       "body": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table.",
@@ -51,10 +50,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
-      "createdAt": 1797029868546
+      "createdAt": 1797111739850
     },
     {
-      "id": "mp-2026-12-11-rss-the-vindication-of-ernst-mach-",
+      "id": "mp-2026-12-12-rss-the-vindication-of-ernst-mach-",
       "topic": "daily-pack",
       "title": "The vindication of Ernst Mach?",
       "body": "Is physics meant to describe reality – or only what we observe?",
@@ -65,10 +64,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797029868546
+      "createdAt": 1797111739850
     },
     {
-      "id": "mp-2026-12-11-rss-matrescence",
+      "id": "mp-2026-12-12-rss-matrescence",
       "topic": "daily-pack",
       "title": "Matrescence",
       "body": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
@@ -79,10 +78,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1797029868546
+      "createdAt": 1797111739850
     },
     {
-      "id": "mp-2026-12-11-rss-the-ai-avalanche-continues-to-sweep-",
+      "id": "mp-2026-12-12-rss-the-ai-avalanche-continues-to-sweep-",
       "topic": "daily-pack",
       "title": "The AI Avalanche Continues to Sweep Over Math",
       "body": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
@@ -93,34 +92,42 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
-      "createdAt": 1797029868546
+      "createdAt": 1797111739850
     },
     {
-      "id": "mp-2026-12-11-rss-the-myth-of-closure",
+      "id": "mp-2026-12-12-rss-5-uncommon-gifts-to-bring-unabashed-",
       "topic": "daily-pack",
-      "title": "The Myth of Closure",
-      "body": "\"Judgements on people are never final, they emerge from summings up which at once suggest the need of a reconsideration. Human arrangements are nothing but loose ends and hazy reckoning.",
+      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+      "body": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose.",
+      "bullets": [
+        "It was not a means to an end.",
+        "It was done purely for delight."
+      ],
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/04/irismurdoch_theseathesea.jpg?fit=320%2C496&amp;ssl=1",
-      "createdAt": 1797029868546
+      "readTimeSec": 19,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/EulersDisk.jpg?resize=680%2C325&#038;ssl=1",
+      "createdAt": 1797111739850
     },
     {
-      "id": "mp-2026-12-11-hn-50852005",
+      "id": "mp-2026-12-12-hn-50854703",
       "topic": "daily-pack",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "body": "A standout essay from impidev. com currently resonating on Hacker News with 1722 points and 845 community reflections.",
-      "takeaway": "Explore the original piece on impidev.substack.com or Stash it for your next deep-work break.",
-      "author": "theorchid",
-      "sourceTitle": "Morning Pack · HN (impidev.substack.com)",
-      "sourceUrl": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "Stop the STOP CSAM Act",
+      "body": "A standout essay from blog. cryptographyengineering.",
+      "bullets": [
+        "com currently resonating on Hacker News with 821 points and 260 community reflections.",
+        "Worth a focused 3-minute read to expand your mental toolkit."
+      ],
+      "takeaway": "Explore the original piece on blog.cryptographyengineering.com or Stash it for your next deep-work break.",
+      "author": "matthewdgreen",
+      "sourceTitle": "Morning Pack · HN (blog.cryptographyengineering.com)",
+      "sourceUrl": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797029868546
+      "createdAt": 1797111739850
     }
   ]
 }
