@@ -1,41 +1,45 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T21:42:19.850Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T20:59:30.638Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-12-tfa",
+      "id": "mp-2026-12-13-tfa",
       "topic": "daily-pack",
-      "title": "Hurricane_Frances",
-      "body": "Hurricane Frances was a deadly and destructive tropical cyclone that affected the U. state of Florida in 2004.",
+      "title": "1995–96_Gillingham_F.C._season",
+      "body": "During the 1995–96 English football season, Gillingham F. competed in the Football League Third Division, the fourth tier of the English football league system.",
       "bullets": [
-        "Frances also struck the Bahamas and other portions of the Southeastern United States.",
-        "A Cape Verde hurricane, it formed from a tropical wave over the Atlantic Ocean, and was the second of four Atlantic hurricanes to have forme"
+        "It was the 64th season in which Gillingham competed in the Football League, and the 46th since the club was voted back into the league in 19",
+        "After being in severe financial difficulties for several months, Gillingham had been saved from going out of business during the summer of 1"
       ],
-      "takeaway": "Today's Featured Knowledge: Category 4 Atlantic hurricane in 2004.",
+      "takeaway": "Today's Featured Knowledge: English football club season.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-12)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Frances",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-13)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Gillingham_F.C._season",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Frances_2004-08-31_1755Z.jpg/960px-Frances_2004-08-31_1755Z.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797111739850
+      "createdAt": 1797195570637
     },
     {
-      "id": "mp-2026-12-12-otd-2012",
+      "id": "mp-2026-12-13-otd-2019",
       "topic": "daily-pack",
-      "title": "On This Day (2012): Kwangmyŏngsŏng-3_Unit_2",
-      "body": "North Korea made its first successful satellite launch, as Kwangmyŏngsŏng-3 Unit 2 reached orbit.. Kwangmyŏngsŏng-3 Unit 2 was the first satellite successfully launched from North Korea, an Earth observation spacecraft that was launched on 12 December 2012, 00:49 UTC, in order to replace the original Kwangmyŏngsŏng-3,",
-      "takeaway": "A defining moment from 2012 on today's date.",
+      "title": "On This Day (2019): Jo_Swinson",
+      "body": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.. Joanne Kate Swinson is a Scottish former politician who was Leader of the Liberal Democrats from July to December 2019.",
+      "bullets": [
+        "Swinson was Member of Parliament (MP) for East Dunbartonshire from 2005 to 2015 and 2017 to 2019.",
+        "In September 2020, Swinson became Director of Partners for a New Economy (P4NE)."
+      ],
+      "takeaway": "A defining moment from 2019 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/12)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2",
+      "sourceTitle": "Morning Pack · History (12/13)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jo_Swinson",
       "sourceType": "morning-pack",
-      "readTimeSec": 17,
-      "createdAt": 1797111739850
+      "readTimeSec": 18,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Official_portrait_of_Jo_Swinson_crop_2.jpg/330px-Official_portrait_of_Jo_Swinson_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797195570637
     },
     {
-      "id": "mp-2026-12-12-rss-ron-johnson-building-the-apple-store",
+      "id": "mp-2026-12-13-rss-ron-johnson-building-the-apple-store",
       "topic": "daily-pack",
       "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
       "body": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table.",
@@ -50,10 +54,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
-      "createdAt": 1797111739850
+      "createdAt": 1797195570637
     },
     {
-      "id": "mp-2026-12-12-rss-the-vindication-of-ernst-mach-",
+      "id": "mp-2026-12-13-rss-the-vindication-of-ernst-mach-",
       "topic": "daily-pack",
       "title": "The vindication of Ernst Mach?",
       "body": "Is physics meant to describe reality – or only what we observe?",
@@ -64,10 +68,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797111739850
+      "createdAt": 1797195570637
     },
     {
-      "id": "mp-2026-12-12-rss-matrescence",
+      "id": "mp-2026-12-13-rss-matrescence",
       "topic": "daily-pack",
       "title": "Matrescence",
       "body": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
@@ -78,10 +82,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1797111739850
+      "createdAt": 1797195570638
     },
     {
-      "id": "mp-2026-12-12-rss-the-ai-avalanche-continues-to-sweep-",
+      "id": "mp-2026-12-13-rss-the-ai-avalanche-continues-to-sweep-",
       "topic": "daily-pack",
       "title": "The AI Avalanche Continues to Sweep Over Math",
       "body": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
@@ -92,10 +96,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
-      "createdAt": 1797111739850
+      "createdAt": 1797195570638
     },
     {
-      "id": "mp-2026-12-12-rss-5-uncommon-gifts-to-bring-unabashed-",
+      "id": "mp-2026-12-13-rss-5-uncommon-gifts-to-bring-unabashed-",
       "topic": "daily-pack",
       "title": "5 Uncommon Gifts to Bring Unabashed Delight",
       "body": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose.",
@@ -110,24 +114,20 @@
       "sourceType": "morning-pack",
       "readTimeSec": 19,
       "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/EulersDisk.jpg?resize=680%2C325&#038;ssl=1",
-      "createdAt": 1797111739850
+      "createdAt": 1797195570638
     },
     {
-      "id": "mp-2026-12-12-hn-50854703",
+      "id": "mp-2026-12-13-hn-50870018",
       "topic": "daily-pack",
-      "title": "Stop the STOP CSAM Act",
-      "body": "A standout essay from blog. cryptographyengineering.",
-      "bullets": [
-        "com currently resonating on Hacker News with 821 points and 260 community reflections.",
-        "Worth a focused 3-minute read to expand your mental toolkit."
-      ],
-      "takeaway": "Explore the original piece on blog.cryptographyengineering.com or Stash it for your next deep-work break.",
-      "author": "matthewdgreen",
-      "sourceTitle": "Morning Pack · HN (blog.cryptographyengineering.com)",
-      "sourceUrl": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "title": "I found re-used images in Alzheimer's papers",
+      "body": "A standout essay from science. com currently resonating on Hacker News with 686 points and 311 community reflections.",
+      "takeaway": "Explore the original piece on science.caseyhandmer.com or Stash it for your next deep-work break.",
+      "author": "momentmaker",
+      "sourceTitle": "Morning Pack · HN (science.caseyhandmer.com)",
+      "sourceUrl": "https://science.caseyhandmer.com/alzheimers/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797111739850
+      "createdAt": 1797195570638
     }
   ]
 }
