@@ -1,45 +1,46 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-13T20:59:30.638Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T00:48:50.772Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-13-tfa",
+      "id": "mp-2026-12-15-tfa",
       "topic": "daily-pack",
-      "title": "1995–96_Gillingham_F.C._season",
-      "body": "During the 1995–96 English football season, Gillingham F. competed in the Football League Third Division, the fourth tier of the English football league system.",
+      "title": "Brian_Eaton",
+      "body": "Air Vice-Marshal Brian Alexander Eaton, was a senior commander in the Royal Australian Air Force (RAAF). Born in Tasmania and raised in Victoria, he joined the RAAF in 1936 and was promoted to flight lieutenant on the outbreak of World War II.",
       "bullets": [
-        "It was the 64th season in which Gillingham competed in the Football League, and the 46th since the club was voted back into the league in 19",
-        "After being in severe financial difficulties for several months, Gillingham had been saved from going out of business during the summer of 1"
+        "He held training positions before being posted to No.",
+        "3 Squadron at the beginning of 1943, flying P‑40 Kittyhawk fighter-bombers in North Africa."
       ],
-      "takeaway": "Today's Featured Knowledge: English football club season.",
+      "takeaway": "Today's Featured Knowledge: Royal Australian Air Force senior commander (1916–1992).",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-13)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Gillingham_F.C._season",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-15)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Brian_Eaton",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797195570637
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/MALTA0154EatonPortrait1954Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1797295730772
     },
     {
-      "id": "mp-2026-12-13-otd-2019",
+      "id": "mp-2026-12-15-otd-2019",
       "topic": "daily-pack",
-      "title": "On This Day (2019): Jo_Swinson",
-      "body": "Jo Swinson (pictured) steps down as Leader of the Liberal Democrats after losing her seat in the 2019 general election making her tenure the shortest in the party's history.. Joanne Kate Swinson is a Scottish former politician who was Leader of the Liberal Democrats from July to December 2019.",
+      "title": "On This Day (2019): Citizenship_Amendment_Act_protests",
+      "body": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.. Protests occurred after the Citizenship Amendment Act (CAA) was enacted by the Government of India on 12 December 2019.",
       "bullets": [
-        "Swinson was Member of Parliament (MP) for East Dunbartonshire from 2005 to 2015 and 2017 to 2019.",
-        "In September 2020, Swinson became Director of Partners for a New Economy (P4NE)."
+        "The move sparked widespread national and overseas ongoing protests against the act and its associated proposals of the National Register of",
+        "The protests first began in Assam and spread swiftly to other states such as Delhi, Meghalaya, Arunachal Pradesh, and Tripura on 4 December"
       ],
       "takeaway": "A defining moment from 2019 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/13)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jo_Swinson",
+      "sourceTitle": "Morning Pack · History (12/15)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
       "sourceType": "morning-pack",
-      "readTimeSec": 18,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Official_portrait_of_Jo_Swinson_crop_2.jpg/330px-Official_portrait_of_Jo_Swinson_crop_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797195570637
+      "readTimeSec": 17,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/JMI_students_and_locals_protesting_against_CAA_NRC.jpg/330px-JMI_students_and_locals_protesting_against_CAA_NRC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797295730772
     },
     {
-      "id": "mp-2026-12-13-rss-ron-johnson-building-the-apple-store",
+      "id": "mp-2026-12-15-rss-ron-johnson-building-the-apple-store",
       "topic": "daily-pack",
       "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
       "body": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table.",
@@ -54,80 +55,76 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
-      "createdAt": 1797195570637
+      "createdAt": 1797295730772
     },
     {
-      "id": "mp-2026-12-13-rss-the-vindication-of-ernst-mach-",
+      "id": "mp-2026-12-15-rss-do-forests-feel-",
       "topic": "daily-pack",
-      "title": "The vindication of Ernst Mach?",
-      "body": "Is physics meant to describe reality – or only what we observe?",
+      "title": "Do forests feel?",
+      "body": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Katharine Mullen",
+      "author": "Aeon Video",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "sourceUrl": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797195570637
+      "imageUrl": "https://images.aeonmedia.co/images/f5c28046-1ff7-4907-ae9c-ec1897f976b4/do-forests-feel-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1797295730772
     },
     {
-      "id": "mp-2026-12-13-rss-matrescence",
+      "id": "mp-2026-12-15-rss-are-bedtime-sounds-actually-helpful-",
       "topic": "daily-pack",
-      "title": "Matrescence",
-      "body": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
+      "title": "Are bedtime sounds actually helpful for getting to sleep?",
+      "body": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Psyche Video",
+      "author": "Sophia La Banca",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+      "sourceUrl": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1797195570638
+      "imageUrl": "https://images.aeonmedia.co/images/0a45820a-f98a-4952-8a41-88f1214fe034/sz-iwin-b_s9am2o4mm-unsplash.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "createdAt": 1797295730772
     },
     {
-      "id": "mp-2026-12-13-rss-the-ai-avalanche-continues-to-sweep-",
+      "id": "mp-2026-12-15-rss-a-protein-folding-expert-would-like-",
       "topic": "daily-pack",
-      "title": "The AI Avalanche Continues to Sweep Over Math",
-      "body": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
+      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+      "body": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.",
       "takeaway": "Distilled from Morning Pack · Quanta Magazine. Tap \"Read\" to dive into the original piece.",
-      "author": "Konstantin Kakaes",
+      "author": "Claire L. Evans",
       "sourceTitle": "Morning Pack · Quanta Magazine",
-      "sourceUrl": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "sourceUrl": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Default.webp",
-      "createdAt": 1797195570638
+      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+      "createdAt": 1797295730772
     },
     {
-      "id": "mp-2026-12-13-rss-5-uncommon-gifts-to-bring-unabashed-",
+      "id": "mp-2026-12-15-rss-how-should-you-live-your-life",
       "topic": "daily-pack",
-      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
-      "body": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose.",
-      "bullets": [
-        "It was not a means to an end.",
-        "It was done purely for delight."
-      ],
+      "title": "How Should You Live Your Life",
+      "body": "“Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy,” Albert Camus wrote in one of the most sobering opening pages in literature. So here you are, having answered affirmatively, consciously or not, now facing the second fundamental question that ripples out of the",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
       "sourceType": "morning-pack",
-      "readTimeSec": 19,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/EulersDisk.jpg?resize=680%2C325&#038;ssl=1",
-      "createdAt": 1797195570638
+      "readTimeSec": 21,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/04/mariehowe_newandselected.jpg?fit=320%2C479&amp;ssl=1",
+      "createdAt": 1797295730772
     },
     {
-      "id": "mp-2026-12-13-hn-50870018",
+      "id": "mp-2026-12-15-hn-50889013",
       "topic": "daily-pack",
-      "title": "I found re-used images in Alzheimer's papers",
-      "body": "A standout essay from science. com currently resonating on Hacker News with 686 points and 311 community reflections.",
-      "takeaway": "Explore the original piece on science.caseyhandmer.com or Stash it for your next deep-work break.",
-      "author": "momentmaker",
-      "sourceTitle": "Morning Pack · HN (science.caseyhandmer.com)",
-      "sourceUrl": "https://science.caseyhandmer.com/alzheimers/",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "body": "A standout essay from api-docs. com currently resonating on Hacker News with 1839 points and 795 community reflections.",
+      "takeaway": "Explore the original piece on api-docs.deepseek.com or Stash it for your next deep-work break.",
+      "author": "dares2573",
+      "sourceTitle": "Morning Pack · HN (api-docs.deepseek.com)",
+      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797195570638
+      "createdAt": 1797295730772
     }
   ]
 }
