@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:58:38.454Z",
+  "generatedAt": "2026-12-16T16:47:46.272Z",
   "generator": "extractive",
   "cards": [
     {
@@ -15,7 +15,7 @@
       "sourceType": "morning-pack",
       "readTimeSec": 17,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/AnnaAnderson1922.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1797386318453
+      "createdAt": 1797439666272
     },
     {
       "id": "mp-2026-12-16-otd-2014",
@@ -29,7 +29,7 @@
       "sourceType": "morning-pack",
       "readTimeSec": 19,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Martin-place-lindt-1.jpg/330px-Martin-place-lindt-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797386318453
+      "createdAt": 1797439666272
     },
     {
       "id": "mp-2026-12-16-rss-ron-johnson-building-the-apple-store",
@@ -47,76 +47,80 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
-      "createdAt": 1797386318453
+      "createdAt": 1797439666272
     },
     {
-      "id": "mp-2026-12-16-rss-structural-limits",
+      "id": "mp-2026-12-16-rss-plato-s-ship-of-state",
       "topic": "daily-pack",
-      "title": "Structural limits",
-      "body": "AlphaFold is AI’s greatest gift to science.",
+      "title": "Plato’s ship of state",
+      "body": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar?",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Gregor Greslehner",
+      "author": "Aeon Video",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+      "sourceUrl": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797386318453
+      "imageUrl": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1797439666272
     },
     {
-      "id": "mp-2026-12-16-rss-i-think-about-birds",
+      "id": "mp-2026-12-16-rss-why-catharsis-isn-t-the-answer-to-an",
       "topic": "daily-pack",
-      "title": "I think about birds",
-      "body": "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche",
+      "title": "Why catharsis isn’t the answer to anger",
+      "body": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Psyche Video",
+      "author": "Amy Arthur",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
+      "sourceUrl": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/bf65d95f-11a2-4220-994e-e204ec1db2e6/i-think-about-birds-landscape-full-size-v2.jpg?top=51&left=135&cropWidth=2368&cropHeight=1332&width=1200&quality=75&format=auto",
-      "createdAt": 1797386318454
+      "imageUrl": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
+      "createdAt": 1797439666272
     },
     {
-      "id": "mp-2026-12-16-rss-a-protein-folding-expert-would-like-",
+      "id": "mp-2026-12-16-rss-these-asteroids-are-spinning-so-fast",
       "topic": "daily-pack",
-      "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-      "body": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.",
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "body": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct.",
       "takeaway": "Distilled from Morning Pack · Quanta Magazine. Tap \"Read\" to dive into the original piece.",
-      "author": "Claire L. Evans",
+      "author": "Robin George Andrews",
       "sourceTitle": "Morning Pack · Quanta Magazine",
-      "sourceUrl": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "sourceUrl": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
-      "createdAt": 1797386318454
+      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+      "createdAt": 1797439666272
     },
     {
-      "id": "mp-2026-12-16-rss-jack-kerouac-s-30-beliefs-and-techni",
+      "id": "mp-2026-12-16-rss-how-to-be-a-dragonfly-notes-on-livin",
       "topic": "daily-pack",
-      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
-      "body": "\"No fear or shame in the dignity of yr experience, language & knowledge.",
+      "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
+      "body": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us.",
+      "bullets": [
+        "We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror.",
+        "True transformation is therefore the supreme act of unselfing."
+      ],
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/15/dragonfly/",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/03/portablejackkerouac.jpg?w=680&#038;ssl=1",
-      "createdAt": 1797386318454
+      "readTimeSec": 21,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/encounteringdragonflies_williams.jpg?fit=320%2C480&amp;ssl=1",
+      "createdAt": 1797439666272
     },
     {
       "id": "mp-2026-12-16-hn-50906571",
       "topic": "daily-pack",
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "body": "A standout essay from github. com currently resonating on Hacker News with 1794 points and 919 community reflections.",
+      "body": "A standout essay from github. com currently resonating on Hacker News with 2418 points and 1211 community reflections.",
       "takeaway": "Explore the original piece on github.com or Stash it for your next deep-work break.",
       "author": "edent",
       "sourceTitle": "Morning Pack · HN (github.com)",
       "sourceUrl": "https://github.com/lostfnm/hotd0g",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797386318454
+      "createdAt": 1797439666272
     }
   ]
 }
