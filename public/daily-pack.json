@@ -1,46 +1,38 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T00:48:50.772Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:58:38.454Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-15-tfa",
+      "id": "mp-2026-12-16-tfa",
       "topic": "daily-pack",
-      "title": "Brian_Eaton",
-      "body": "Air Vice-Marshal Brian Alexander Eaton, was a senior commander in the Royal Australian Air Force (RAAF). Born in Tasmania and raised in Victoria, he joined the RAAF in 1936 and was promoted to flight lieutenant on the outbreak of World War II.",
-      "bullets": [
-        "He held training positions before being posted to No.",
-        "3 Squadron at the beginning of 1943, flying P‑40 Kittyhawk fighter-bombers in North Africa."
-      ],
-      "takeaway": "Today's Featured Knowledge: Royal Australian Air Force senior commander (1916–1992).",
+      "title": "Anna_Anderson",
+      "body": "Anna Anderson was an impostor who claimed to be Grand Duchess Anastasia Nikolaevna of Russia. Anastasia, the youngest daughter of the last Tsar and Tsarina of Russia, Nicholas II and Alexandra, was murdered along with her parents and siblings on 17 July 1918 by Bolshevik revolutionaries in Yekaterinburg, Russia, but th",
+      "takeaway": "Today's Featured Knowledge: Impostor of Grand Duchess Anastasia (1896–1984).",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-15)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Brian_Eaton",
-      "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/MALTA0154EatonPortrait1954Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1797295730772
-    },
-    {
-      "id": "mp-2026-12-15-otd-2019",
-      "topic": "daily-pack",
-      "title": "On This Day (2019): Citizenship_Amendment_Act_protests",
-      "body": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.. Protests occurred after the Citizenship Amendment Act (CAA) was enacted by the Government of India on 12 December 2019.",
-      "bullets": [
-        "The move sparked widespread national and overseas ongoing protests against the act and its associated proposals of the National Register of",
-        "The protests first began in Assam and spread swiftly to other states such as Delhi, Meghalaya, Arunachal Pradesh, and Tripura on 4 December"
-      ],
-      "takeaway": "A defining moment from 2019 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/15)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Citizenship_Amendment_Act_protests",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-16)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anna_Anderson",
       "sourceType": "morning-pack",
       "readTimeSec": 17,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/JMI_students_and_locals_protesting_against_CAA_NRC.jpg/330px-JMI_students_and_locals_protesting_against_CAA_NRC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797295730772
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/AnnaAnderson1922.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1797386318453
     },
     {
-      "id": "mp-2026-12-15-rss-ron-johnson-building-the-apple-store",
+      "id": "mp-2026-12-16-otd-2014",
+      "topic": "daily-pack",
+      "title": "On This Day (2014): Lindt_Cafe_siege",
+      "body": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.. The Lindt Café siege was a terrorist hostage-taking that occurred on 15–16 December 2014 when a lone gunman, Man Haron Monis, held ten customers and e",
+      "takeaway": "A defining moment from 2014 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/16)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
+      "sourceType": "morning-pack",
+      "readTimeSec": 19,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Martin-place-lindt-1.jpg/330px-Martin-place-lindt-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797386318453
+    },
+    {
+      "id": "mp-2026-12-16-rss-ron-johnson-building-the-apple-store",
       "topic": "daily-pack",
       "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
       "body": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table.",
@@ -55,38 +47,38 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
-      "createdAt": 1797295730772
+      "createdAt": 1797386318453
     },
     {
-      "id": "mp-2026-12-15-rss-do-forests-feel-",
+      "id": "mp-2026-12-16-rss-structural-limits",
       "topic": "daily-pack",
-      "title": "Do forests feel?",
-      "body": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon",
+      "title": "Structural limits",
+      "body": "AlphaFold is AI’s greatest gift to science.",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Aeon Video",
+      "author": "Gregor Greslehner",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+      "sourceUrl": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/f5c28046-1ff7-4907-ae9c-ec1897f976b4/do-forests-feel-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797295730772
+      "imageUrl": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1797386318453
     },
     {
-      "id": "mp-2026-12-15-rss-are-bedtime-sounds-actually-helpful-",
+      "id": "mp-2026-12-16-rss-i-think-about-birds",
       "topic": "daily-pack",
-      "title": "Are bedtime sounds actually helpful for getting to sleep?",
-      "body": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche",
+      "title": "I think about birds",
+      "body": "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Sophia La Banca",
+      "author": "Psyche Video",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
+      "sourceUrl": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/0a45820a-f98a-4952-8a41-88f1214fe034/sz-iwin-b_s9am2o4mm-unsplash.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "createdAt": 1797295730772
+      "imageUrl": "https://images.aeonmedia.co/images/bf65d95f-11a2-4220-994e-e204ec1db2e6/i-think-about-birds-landscape-full-size-v2.jpg?top=51&left=135&cropWidth=2368&cropHeight=1332&width=1200&quality=75&format=auto",
+      "createdAt": 1797386318454
     },
     {
-      "id": "mp-2026-12-15-rss-a-protein-folding-expert-would-like-",
+      "id": "mp-2026-12-16-rss-a-protein-folding-expert-would-like-",
       "topic": "daily-pack",
       "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
       "body": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.",
@@ -97,34 +89,34 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
-      "createdAt": 1797295730772
+      "createdAt": 1797386318454
     },
     {
-      "id": "mp-2026-12-15-rss-how-should-you-live-your-life",
+      "id": "mp-2026-12-16-rss-jack-kerouac-s-30-beliefs-and-techni",
       "topic": "daily-pack",
-      "title": "How Should You Live Your Life",
-      "body": "“Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy,” Albert Camus wrote in one of the most sobering opening pages in literature. So here you are, having answered affirmatively, consciously or not, now facing the second fundamental question that ripples out of the",
+      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
+      "body": "\"No fear or shame in the dignity of yr experience, language & knowledge.",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
-      "sourceType": "morning-pack",
-      "readTimeSec": 21,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/04/mariehowe_newandselected.jpg?fit=320%2C479&amp;ssl=1",
-      "createdAt": 1797295730772
-    },
-    {
-      "id": "mp-2026-12-15-hn-50889013",
-      "topic": "daily-pack",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "body": "A standout essay from api-docs. com currently resonating on Hacker News with 1839 points and 795 community reflections.",
-      "takeaway": "Explore the original piece on api-docs.deepseek.com or Stash it for your next deep-work break.",
-      "author": "dares2573",
-      "sourceTitle": "Morning Pack · HN (api-docs.deepseek.com)",
-      "sourceUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797295730772
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/03/portablejackkerouac.jpg?w=680&#038;ssl=1",
+      "createdAt": 1797386318454
+    },
+    {
+      "id": "mp-2026-12-16-hn-50906571",
+      "topic": "daily-pack",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "body": "A standout essay from github. com currently resonating on Hacker News with 1794 points and 919 community reflections.",
+      "takeaway": "Explore the original piece on github.com or Stash it for your next deep-work break.",
+      "author": "edent",
+      "sourceTitle": "Morning Pack · HN (github.com)",
+      "sourceUrl": "https://github.com/lostfnm/hotd0g",
+      "sourceType": "morning-pack",
+      "readTimeSec": 15,
+      "createdAt": 1797386318454
     }
   ]
 }
