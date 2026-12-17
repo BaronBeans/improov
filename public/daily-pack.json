@@ -1,84 +1,87 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T16:47:46.272Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T12:31:28.152Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-16-tfa",
+      "id": "mp-2026-12-17-tfa",
       "topic": "daily-pack",
-      "title": "Anna_Anderson",
-      "body": "Anna Anderson was an impostor who claimed to be Grand Duchess Anastasia Nikolaevna of Russia. Anastasia, the youngest daughter of the last Tsar and Tsarina of Russia, Nicholas II and Alexandra, was murdered along with her parents and siblings on 17 July 1918 by Bolshevik revolutionaries in Yekaterinburg, Russia, but th",
-      "takeaway": "Today's Featured Knowledge: Impostor of Grand Duchess Anastasia (1896–1984).",
-      "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-16)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Anna_Anderson",
-      "sourceType": "morning-pack",
-      "readTimeSec": 17,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/AnnaAnderson1922.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1797439666272
-    },
-    {
-      "id": "mp-2026-12-16-otd-2014",
-      "topic": "daily-pack",
-      "title": "On This Day (2014): Lindt_Cafe_siege",
-      "body": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.. The Lindt Café siege was a terrorist hostage-taking that occurred on 15–16 December 2014 when a lone gunman, Man Haron Monis, held ten customers and e",
-      "takeaway": "A defining moment from 2014 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/16)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Lindt_Cafe_siege",
-      "sourceType": "morning-pack",
-      "readTimeSec": 19,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Martin-place-lindt-1.jpg/330px-Martin-place-lindt-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797439666272
-    },
-    {
-      "id": "mp-2026-12-16-rss-ron-johnson-building-the-apple-store",
-      "topic": "daily-pack",
-      "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
-      "body": "Ron Johnson created the Apple Store with Steve Jobs. When they first met, Apple’s entire product lineup—four products— fit on a small table.",
+      "title": "SMS_Schleswig-Holstein",
+      "body": "SMS Schleswig-Holstein was the last of the five pre-dreadnought-type Deutschland-class battleships built by the German Kaiserliche Marine. The ship, named for the province of Schleswig-Holstein, was laid down in the Germaniawerft shipyard in Kiel in August 1905 and commissioned into the fleet nearly three years later i",
       "bullets": [
-        "Ron came from Target, where every single store carried 100,000 items.",
-        "Yet every Tuesday, Ron and Steve met in a warehouse near Cupertino to design … The post Ron Johnson: Building the Apple Store with Steve Job"
+        "The ships of her class were already outdated by the time they entered service, being inferior in size, armor, firepower, and speed to the ne",
+        "She nevertheless saw extensive service over a career that lasted nearly forty years, across three iterations of the German Navy."
       ],
+      "takeaway": "Today's Featured Knowledge: German Imperial Navy battleship.",
+      "author": "Wikipedia Featured",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-17)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein",
+      "sourceType": "morning-pack",
+      "readTimeSec": 16,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bundesarchiv_DVM_10_Bild-23-63-47%2C_Linienschiff_%22Schleswig-Holstein%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1797510688152
+    },
+    {
+      "id": "mp-2026-12-17-otd-2021",
+      "topic": "daily-pack",
+      "title": "On This Day (2021): 2021_Osaka_building_fire",
+      "body": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.. On 17 December 2021, a fire occurred in a psychiatric clinic located on the fourth floor of the Dojima Kita Building in Kita-ku, Osaka, Japan.",
+      "bullets": [
+        "The fire is suspected to have been started deliberately.",
+        "It killed 26 people and injured another."
+      ],
+      "takeaway": "A defining moment from 2021 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/17)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire",
+      "sourceType": "morning-pack",
+      "readTimeSec": 15,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2021_Osaka_building_fire_1_20211219.jpg/330px-2021_Osaka_building_fire_1_20211219.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797510688152
+    },
+    {
+      "id": "mp-2026-12-17-rss-year-in-review-the-knowledge-project",
+      "topic": "daily-pack",
+      "title": "Year In Review: The Knowledge Project",
+      "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
       "takeaway": "Distilled from Morning Pack · Farnam Street. Tap \"Read\" to dive into the original piece.",
       "author": "Craig",
       "sourceTitle": "Morning Pack · Farnam Street",
-      "sourceUrl": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+      "sourceUrl": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-06.44.38-300x169.png",
-      "createdAt": 1797439666272
+      "readTimeSec": 21,
+      "createdAt": 1797510688152
     },
     {
-      "id": "mp-2026-12-16-rss-plato-s-ship-of-state",
+      "id": "mp-2026-12-17-rss-the-search-for-dark-matter",
       "topic": "daily-pack",
-      "title": "Plato’s ship of state",
-      "body": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar?",
+      "title": "The search for dark matter",
+      "body": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
       "author": "Aeon Video",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+      "sourceUrl": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/616e35fa-bb7d-4a22-8e27-e7254899a16d/platos-ship-of-state-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797439666272
+      "imageUrl": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1797510688152
     },
     {
-      "id": "mp-2026-12-16-rss-why-catharsis-isn-t-the-answer-to-an",
+      "id": "mp-2026-12-17-rss-the-popular-idea-of-masked-autism-an",
       "topic": "daily-pack",
-      "title": "Why catharsis isn’t the answer to anger",
-      "body": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "body": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Amy Arthur",
+      "author": "Ben Lovett",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "sourceUrl": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/88920f90-4708-4037-bc58-b147a9ee01e4/sz-gettyimages-1305475315.jpg?top=125&left=0&cropWidth=2400&cropHeight=1350&width=1200&quality=75&format=auto",
-      "createdAt": 1797439666272
+      "imageUrl": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
+      "createdAt": 1797510688152
     },
     {
-      "id": "mp-2026-12-16-rss-these-asteroids-are-spinning-so-fast",
+      "id": "mp-2026-12-17-rss-these-asteroids-are-spinning-so-fast",
       "topic": "daily-pack",
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
       "body": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct.",
@@ -89,38 +92,34 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
-      "createdAt": 1797439666272
+      "createdAt": 1797510688152
     },
     {
-      "id": "mp-2026-12-16-rss-how-to-be-a-dragonfly-notes-on-livin",
+      "id": "mp-2026-12-17-rss-how-to-hold-yourself",
       "topic": "daily-pack",
-      "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
-      "body": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us.",
-      "bullets": [
-        "We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror.",
-        "True transformation is therefore the supreme act of unselfing."
-      ],
+      "title": "How to Hold Yourself",
+      "body": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. All fairy tales deal",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/15/dragonfly/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/16/wood/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/encounteringdragonflies_williams.jpg?fit=320%2C480&amp;ssl=1",
-      "createdAt": 1797439666272
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/02/arthurrackham_grimm27.jpg?w=680&#038;ssl=1",
+      "createdAt": 1797510688152
     },
     {
-      "id": "mp-2026-12-16-hn-50906571",
+      "id": "mp-2026-12-17-hn-50924202",
       "topic": "daily-pack",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "body": "A standout essay from github. com currently resonating on Hacker News with 2418 points and 1211 community reflections.",
-      "takeaway": "Explore the original piece on github.com or Stash it for your next deep-work break.",
-      "author": "edent",
-      "sourceTitle": "Morning Pack · HN (github.com)",
-      "sourceUrl": "https://github.com/lostfnm/hotd0g",
+      "title": "The end of Anna's Archive",
+      "body": "A standout essay from annas-archive. gl currently resonating on Hacker News with 3400 points and 823 community reflections.",
+      "takeaway": "Explore the original piece on annas-archive.gl or Stash it for your next deep-work break.",
+      "author": "jarboot",
+      "sourceTitle": "Morning Pack · HN (annas-archive.gl)",
+      "sourceUrl": "https://annas-archive.gl/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797439666272
+      "createdAt": 1797510688152
     }
   ]
 }
