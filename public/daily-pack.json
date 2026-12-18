@@ -1,46 +1,38 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T12:31:28.152Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T12:06:38.827Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-17-tfa",
+      "id": "mp-2026-12-18-tfa",
       "topic": "daily-pack",
-      "title": "SMS_Schleswig-Holstein",
-      "body": "SMS Schleswig-Holstein was the last of the five pre-dreadnought-type Deutschland-class battleships built by the German Kaiserliche Marine. The ship, named for the province of Schleswig-Holstein, was laid down in the Germaniawerft shipyard in Kiel in August 1905 and commissioned into the fleet nearly three years later i",
-      "bullets": [
-        "The ships of her class were already outdated by the time they entered service, being inferior in size, armor, firepower, and speed to the ne",
-        "She nevertheless saw extensive service over a career that lasted nearly forty years, across three iterations of the German Navy."
-      ],
-      "takeaway": "Today's Featured Knowledge: German Imperial Navy battleship.",
+      "title": "For_Your_Eyes_Only_(short_story_collection)",
+      "body": "For Your Eyes Only is a collection of short stories by Ian Fleming, and the eighth book to feature the fictional British Secret Service agent Commander James Bond. It was first published by Jonathan Cape on 11 April 1960.",
+      "takeaway": "Today's Featured Knowledge: Collection of short stories by Ian Fleming.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-17)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein",
-      "sourceType": "morning-pack",
-      "readTimeSec": 16,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bundesarchiv_DVM_10_Bild-23-63-47%2C_Linienschiff_%22Schleswig-Holstein%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1797510688152
-    },
-    {
-      "id": "mp-2026-12-17-otd-2021",
-      "topic": "daily-pack",
-      "title": "On This Day (2021): 2021_Osaka_building_fire",
-      "body": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.. On 17 December 2021, a fire occurred in a psychiatric clinic located on the fourth floor of the Dojima Kita Building in Kita-ku, Osaka, Japan.",
-      "bullets": [
-        "The fire is suspected to have been started deliberately.",
-        "It killed 26 people and injured another."
-      ],
-      "takeaway": "A defining moment from 2021 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/17)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2021_Osaka_building_fire",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-18)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(short_story_collection)",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2021_Osaka_building_fire_1_20211219.jpg/330px-2021_Osaka_building_fire_1_20211219.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797510688152
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/66/For_Your_Eyes_Only-Ian_Fleming.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1797595598827
     },
     {
-      "id": "mp-2026-12-17-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-18-otd-2023",
+      "topic": "daily-pack",
+      "title": "On This Day (2023): 2023_Serbian_election_protests",
+      "body": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.. On 18 December 2023, a series of mass protests began in Belgrade, the capital city of Serbia, after the parliamentary and Belgrade City Assembly elections on 17 Decembe",
+      "takeaway": "A defining moment from 2023 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/18)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests",
+      "sourceType": "morning-pack",
+      "readTimeSec": 18,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2023_Serbian_election_protests%2C_24_December_%281%29.png/330px-2023_Serbian_election_protests%2C_24_December_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797595598827
+    },
+    {
+      "id": "mp-2026-12-18-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -50,38 +42,38 @@
       "sourceUrl": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "createdAt": 1797510688152
+      "createdAt": 1797595598827
     },
     {
-      "id": "mp-2026-12-17-rss-the-search-for-dark-matter",
+      "id": "mp-2026-12-18-rss-doulas-at-the-threshold",
       "topic": "daily-pack",
-      "title": "The search for dark matter",
-      "body": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
+      "title": "Doulas at the threshold",
+      "body": "The war over childbirth pits safety against sovereignty.",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Aeon Video",
+      "author": "Sunni Hart",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "sourceUrl": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/450cde4a-6981-4990-90e4-75438a0a19aa/the-search-for-dark-matter-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797510688152
+      "imageUrl": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1797595598827
     },
     {
-      "id": "mp-2026-12-17-rss-the-popular-idea-of-masked-autism-an",
+      "id": "mp-2026-12-18-rss-the-happiest-people-in-the-world-",
       "topic": "daily-pack",
-      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-      "body": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
+      "title": "The happiest people in the world?",
+      "body": "The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Ben Lovett",
+      "author": "Psyche Video",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "sourceUrl": "https://psyche.co/videos/is-finland-the-worlds-happiest-country-it-depends-on-what-you-ask",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/2c9d531f-354b-4887-9155-3914e12ae8d8/sz-this-marc-andre-paradis-obmzkzeza5c-unsplash.jpg?top=131&left=0&cropWidth=2512&cropHeight=1413&width=1200&quality=75&format=auto",
-      "createdAt": 1797510688152
+      "imageUrl": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "createdAt": 1797595598827
     },
     {
-      "id": "mp-2026-12-17-rss-these-asteroids-are-spinning-so-fast",
+      "id": "mp-2026-12-18-rss-these-asteroids-are-spinning-so-fast",
       "topic": "daily-pack",
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
       "body": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct.",
@@ -92,34 +84,34 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
-      "createdAt": 1797510688152
+      "createdAt": 1797595598827
     },
     {
-      "id": "mp-2026-12-17-rss-how-to-hold-yourself",
+      "id": "mp-2026-12-18-rss-trees-stars-and-golden-birds-favorit",
       "topic": "daily-pack",
-      "title": "How to Hold Yourself",
-      "body": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. All fairy tales deal",
+      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+      "body": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication.",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/16/wood/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
       "sourceType": "morning-pack",
-      "readTimeSec": 21,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/02/arthurrackham_grimm27.jpg?w=680&#038;ssl=1",
-      "createdAt": 1797510688152
+      "readTimeSec": 22,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
+      "createdAt": 1797595598827
     },
     {
-      "id": "mp-2026-12-17-hn-50924202",
+      "id": "mp-2026-12-18-hn-50924121",
       "topic": "daily-pack",
-      "title": "The end of Anna's Archive",
-      "body": "A standout essay from annas-archive. gl currently resonating on Hacker News with 3400 points and 823 community reflections.",
-      "takeaway": "Explore the original piece on annas-archive.gl or Stash it for your next deep-work break.",
-      "author": "jarboot",
-      "sourceTitle": "Morning Pack · HN (annas-archive.gl)",
-      "sourceUrl": "https://annas-archive.gl/",
+      "title": "Internet Friends",
+      "body": "A standout essay from xkcd. com currently resonating on Hacker News with 2985 points and 604 community reflections.",
+      "takeaway": "Explore the original piece on xkcd.com or Stash it for your next deep-work break.",
+      "author": "bergie",
+      "sourceTitle": "Morning Pack · HN (xkcd.com)",
+      "sourceUrl": "https://xkcd.com/3338/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797510688152
+      "createdAt": 1797595598827
     }
   ]
 }
