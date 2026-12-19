@@ -1,38 +1,42 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T12:06:38.827Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T11:36:27.022Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-18-tfa",
+      "id": "mp-2026-12-19-tfa",
       "topic": "daily-pack",
-      "title": "For_Your_Eyes_Only_(short_story_collection)",
-      "body": "For Your Eyes Only is a collection of short stories by Ian Fleming, and the eighth book to feature the fictional British Secret Service agent Commander James Bond. It was first published by Jonathan Cape on 11 April 1960.",
-      "takeaway": "Today's Featured Knowledge: Collection of short stories by Ian Fleming.",
+      "title": "Martinique_macaw",
+      "body": "The Martinique macaw or orange-bellied macaw is a hypothetical extinct species of macaw which may have lived on the Lesser Antillean island of Martinique, in the eastern Caribbean Sea. It was scientifically described by Walter Rothschild in 1905, based on a 1630s description of blue and orange-yellow macaws by Jacques",
+      "bullets": [
+        "No other evidence of its existence is known, but it may have been depicted in a 1626 painting.",
+        "Some writers have suggested that the birds observed were actually blue-and-yellow macaws."
+      ],
+      "takeaway": "Today's Featured Knowledge: Extinct species of bird.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-18)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/For_Your_Eyes_Only_(short_story_collection)",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-19)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Martinique_macaw",
+      "sourceType": "morning-pack",
+      "readTimeSec": 17,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ara_martinica.jpg/960px-Ara_martinica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797680187022
+    },
+    {
+      "id": "mp-2026-12-19-otd-2016",
+      "topic": "daily-pack",
+      "title": "On This Day (2016): Andrei_Karlov",
+      "body": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.. Andrei Gennadyevich Karlov was a Russian diplomat who served as the Russian ambassador to Turkey and earlier as the Russian ambassador to North Korea.",
+      "takeaway": "A defining moment from 2016 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/19)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Andrei_Karlov",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/6/66/For_Your_Eyes_Only-Ian_Fleming.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1797595598827
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg/330px-Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797680187022
     },
     {
-      "id": "mp-2026-12-18-otd-2023",
-      "topic": "daily-pack",
-      "title": "On This Day (2023): 2023_Serbian_election_protests",
-      "body": "A series of mass protests began in Belgrade, Serbia, alleging electoral irregularities in the Serbian parliament and Belgrade city assembly elections.. On 18 December 2023, a series of mass protests began in Belgrade, the capital city of Serbia, after the parliamentary and Belgrade City Assembly elections on 17 Decembe",
-      "takeaway": "A defining moment from 2023 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/18)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2023_Serbian_election_protests",
-      "sourceType": "morning-pack",
-      "readTimeSec": 18,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2023_Serbian_election_protests%2C_24_December_%281%29.png/330px-2023_Serbian_election_protests%2C_24_December_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797595598827
-    },
-    {
-      "id": "mp-2026-12-18-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-19-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -42,10 +46,10 @@
       "sourceUrl": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "createdAt": 1797595598827
+      "createdAt": 1797680187022
     },
     {
-      "id": "mp-2026-12-18-rss-doulas-at-the-threshold",
+      "id": "mp-2026-12-19-rss-doulas-at-the-threshold",
       "topic": "daily-pack",
       "title": "Doulas at the threshold",
       "body": "The war over childbirth pits safety against sovereignty.",
@@ -56,10 +60,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797595598827
+      "createdAt": 1797680187022
     },
     {
-      "id": "mp-2026-12-18-rss-the-happiest-people-in-the-world-",
+      "id": "mp-2026-12-19-rss-the-happiest-people-in-the-world-",
       "topic": "daily-pack",
       "title": "The happiest people in the world?",
       "body": "The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche",
@@ -70,48 +74,48 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1797595598827
+      "createdAt": 1797680187022
     },
     {
-      "id": "mp-2026-12-18-rss-these-asteroids-are-spinning-so-fast",
+      "id": "mp-2026-12-19-rss-why-does-nature-rhyme-",
       "topic": "daily-pack",
-      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "body": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct.",
+      "title": "Why Does Nature Rhyme?",
+      "body": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.",
       "takeaway": "Distilled from Morning Pack · Quanta Magazine. Tap \"Read\" to dive into the original piece.",
-      "author": "Robin George Andrews",
+      "author": "Natalie Wolchover",
       "sourceTitle": "Morning Pack · Quanta Magazine",
-      "sourceUrl": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "sourceUrl": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
-      "createdAt": 1797595598827
+      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+      "createdAt": 1797680187022
     },
     {
-      "id": "mp-2026-12-18-rss-trees-stars-and-golden-birds-favorit",
+      "id": "mp-2026-12-19-rss-how-to-get-over-someone-help-for-hea",
       "topic": "daily-pack",
-      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
-      "body": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication.",
+      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+      "body": "Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup. Already a bridge figure between medicine and literature, he found himself haunted by a Somerset Maugham",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
       "sourceType": "morning-pack",
       "readTimeSec": 22,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
-      "createdAt": 1797595598827
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/02/TadpoleGalaxy_TheMarginalian.jpg?resize=680%2C743&#038;ssl=1",
+      "createdAt": 1797680187022
     },
     {
-      "id": "mp-2026-12-18-hn-50924121",
+      "id": "mp-2026-12-19-hn-50955002",
       "topic": "daily-pack",
-      "title": "Internet Friends",
-      "body": "A standout essay from xkcd. com currently resonating on Hacker News with 2985 points and 604 community reflections.",
-      "takeaway": "Explore the original piece on xkcd.com or Stash it for your next deep-work break.",
-      "author": "bergie",
-      "sourceTitle": "Morning Pack · HN (xkcd.com)",
-      "sourceUrl": "https://xkcd.com/3338/",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "body": "A standout essay from project-elyx. io currently resonating on Hacker News with 1215 points and 332 community reflections.",
+      "takeaway": "Explore the original piece on project-elyx.github.io or Stash it for your next deep-work break.",
+      "author": "rendx",
+      "sourceTitle": "Morning Pack · HN (project-elyx.github.io)",
+      "sourceUrl": "https://project-elyx.github.io/ATor/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797595598827
+      "createdAt": 1797680187022
     }
   ]
 }
