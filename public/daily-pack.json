@@ -1,42 +1,46 @@
 {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T11:36:27.022Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T11:43:48.874Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-19-tfa",
+      "id": "mp-2026-12-20-tfa",
       "topic": "daily-pack",
-      "title": "Martinique_macaw",
-      "body": "The Martinique macaw or orange-bellied macaw is a hypothetical extinct species of macaw which may have lived on the Lesser Antillean island of Martinique, in the eastern Caribbean Sea. It was scientifically described by Walter Rothschild in 1905, based on a 1630s description of blue and orange-yellow macaws by Jacques",
+      "title": "In_Memory_of_Theo_Faiss",
+      "body": "In Memory of Theo Faiss is the name of two related 1921 reliefs by the English sculptor Edith Maryon. A close associate of Anthroposophical Society leader Rudolf Steiner, Maryon made the work to commemorate the seven-year-old Theo Faiss, who was killed by an overturned horse-drawn wagon in 1914.",
       "bullets": [
-        "No other evidence of its existence is known, but it may have been depicted in a 1626 painting.",
-        "Some writers have suggested that the birds observed were actually blue-and-yellow macaws."
+        "Faiss had been well liked by the community in Dornach, Switzerland—the centre of Steiner's spiritual movement and the place where the Societ",
+        "In the years afterwards, Steiner frequently invoked Faiss's death, terming it a voluntary sacrifice that enveloped the Goetheanum with a pro"
       ],
-      "takeaway": "Today's Featured Knowledge: Extinct species of bird.",
+      "takeaway": "Today's Featured Knowledge: 1921 reliefs by Edith Maryon.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-19)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Martinique_macaw",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-20)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/In_Memory_of_Theo_Faiss",
       "sourceType": "morning-pack",
-      "readTimeSec": 17,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ara_martinica.jpg/960px-Ara_martinica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797680187022
+      "readTimeSec": 16,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/In_Memory_of_Theo_Faiss_by_Edith_Maryon_%28version_1%29.jpg/960px-In_Memory_of_Theo_Faiss_by_Edith_Maryon_%28version_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797767028874
     },
     {
-      "id": "mp-2026-12-19-otd-2016",
+      "id": "mp-2026-12-20-otd-2007",
       "topic": "daily-pack",
-      "title": "On This Day (2016): Andrei_Karlov",
-      "body": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.. Andrei Gennadyevich Karlov was a Russian diplomat who served as the Russian ambassador to Turkey and earlier as the Russian ambassador to North Korea.",
-      "takeaway": "A defining moment from 2016 on today's date.",
+      "title": "On This Day (2007): Pablo_Picasso",
+      "body": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.. Pablo Ruiz Picasso was a Spanish painter, sculptor, printmaker, and ceramicist who spent most of his adult life in France.",
+      "bullets": [
+        "As one of the most influential artists of the 20th century, he is known for co-founding the Cubist movement, the invention of constructed sc",
+        "Among his most famous works are the proto-Cubist Les Demoiselles d'Avignon (1907) and the anti-war painting Guernica (1937), a dramatic port"
+      ],
+      "takeaway": "A defining moment from 2007 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/19)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Andrei_Karlov",
+      "sourceTitle": "Morning Pack · History (12/20)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pablo_Picasso",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg/330px-Andrei_Gennadjewitsch_Karlow_3x4_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797680187022
+      "readTimeSec": 16,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1797767028874
     },
     {
-      "id": "mp-2026-12-19-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-20-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -46,10 +50,10 @@
       "sourceUrl": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "createdAt": 1797680187022
+      "createdAt": 1797767028874
     },
     {
-      "id": "mp-2026-12-19-rss-doulas-at-the-threshold",
+      "id": "mp-2026-12-20-rss-doulas-at-the-threshold",
       "topic": "daily-pack",
       "title": "Doulas at the threshold",
       "body": "The war over childbirth pits safety against sovereignty.",
@@ -60,10 +64,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797680187022
+      "createdAt": 1797767028874
     },
     {
-      "id": "mp-2026-12-19-rss-the-happiest-people-in-the-world-",
+      "id": "mp-2026-12-20-rss-the-happiest-people-in-the-world-",
       "topic": "daily-pack",
       "title": "The happiest people in the world?",
       "body": "The famous ranking rests on a single survey question – ask another one, and a very different country comes out on top - Video by Howtown Watch on Psyche",
@@ -74,10 +78,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/b240f0c0-49d9-4442-9ade-297193ba50cb/the-happiest-people-in-the-world-landscape-2.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1797680187022
+      "createdAt": 1797767028874
     },
     {
-      "id": "mp-2026-12-19-rss-why-does-nature-rhyme-",
+      "id": "mp-2026-12-20-rss-why-does-nature-rhyme-",
       "topic": "daily-pack",
       "title": "Why Does Nature Rhyme?",
       "body": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.",
@@ -88,34 +92,34 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
-      "createdAt": 1797680187022
+      "createdAt": 1797767028874
     },
     {
-      "id": "mp-2026-12-19-rss-how-to-get-over-someone-help-for-hea",
+      "id": "mp-2026-12-20-rss-the-weather-keeper-an-illustrated-od",
       "topic": "daily-pack",
-      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
-      "body": "Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup. Already a bridge figure between medicine and literature, he found himself haunted by a Somerset Maugham",
+      "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
+      "body": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Pulsating beneath this elemental truth is the disquieting reminder that the hardest thing in life isn’t getting what you want but know",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
       "sourceType": "morning-pack",
-      "readTimeSec": 22,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/02/TadpoleGalaxy_TheMarginalian.jpg?resize=680%2C743&#038;ssl=1",
-      "createdAt": 1797680187022
+      "readTimeSec": 23,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/WeatherKeeper_cover.jpg?fit=320%2C299&amp;ssl=1",
+      "createdAt": 1797767028874
     },
     {
-      "id": "mp-2026-12-19-hn-50955002",
+      "id": "mp-2026-12-20-hn-50965083",
       "topic": "daily-pack",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "body": "A standout essay from project-elyx. io currently resonating on Hacker News with 1215 points and 332 community reflections.",
-      "takeaway": "Explore the original piece on project-elyx.github.io or Stash it for your next deep-work break.",
-      "author": "rendx",
-      "sourceTitle": "Morning Pack · HN (project-elyx.github.io)",
-      "sourceUrl": "https://project-elyx.github.io/ATor/",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "body": "A standout essay from twitter. com currently resonating on Hacker News with 2510 points and 852 community reflections.",
+      "takeaway": "Explore the original piece on twitter.com or Stash it for your next deep-work break.",
+      "author": "fauigerzigerk",
+      "sourceTitle": "Morning Pack · HN (twitter.com)",
+      "sourceUrl": "https://twitter.com/mark_k/status/2134189805395120497",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797680187022
+      "createdAt": 1797767028874
     }
   ]
 }
