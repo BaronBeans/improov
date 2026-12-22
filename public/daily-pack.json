@@ -1,46 +1,41 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T14:28:02.467Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T13:36:53.037Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-21-tfa",
+      "id": "mp-2026-12-22-tfa",
       "topic": "daily-pack",
-      "title": "Fredonian_Rebellion",
-      "body": "The Fredonian Rebellion or Texan revolt of 1826 was the first attempt by Texans to secede from Mexico. The settlers, led by empresario Haden Edwards, declared independence from Mexican Texas and created the Republic of Fredonia near Nacogdoches.",
+      "title": "Title_(song)",
+      "body": "\"Title\" is a song by American singer-songwriter Meghan Trainor from her 2014 debut extended play of the same name. She wrote the track with its producer, Kevin Kadish.",
       "bullets": [
-        "The short-lived republic encompassed the land the Mexican government had granted to Edwards in 1825 and included areas that had been previou",
-        "Edwards's actions soon alienated the established residents, and the increasing hostilities between them and settlers recruited by Edwards le"
+        "Epic Records considered it for release as Trainor's second single but eventually decided on \"Lips Are Movin\" (2014).",
+        "The song is in a doo-wop style with Caribbean influences."
       ],
-      "takeaway": "Today's Featured Knowledge: 1826–27 secession attempt in Mexican Texas.",
+      "takeaway": "Today's Featured Knowledge: 2014 song by Meghan Trainor.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-21)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Fredonian_Rebellion",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-22)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Title_(song)",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Map_of_Texas_highlighting_Nacogdoches_County.svg/960px-Map_of_Texas_highlighting_Nacogdoches_County.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797863282466
+      "createdAt": 1797946613037
     },
     {
-      "id": "mp-2026-12-21-otd-2018",
+      "id": "mp-2026-12-22-otd-2018",
       "topic": "daily-pack",
-      "title": "On This Day (2018): Special_Boat_Service",
-      "body": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.. The Special Boat Service (SBS) is the special forces unit of the United Kingdom's Royal Navy.",
-      "bullets": [
-        "The SBS can trace its origins back to the Second World War when the Army Special Boat Section was formed in 1940.",
-        "After the Second World War, the Royal Navy formed special forces with several name changes—Special Boat Company was adopted in 1951 and re-d"
-      ],
+      "title": "On This Day (2018): 2018_Sunda_Strait_tsunami",
+      "body": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.. The 2018 Sunda Strait tsunami occurred on 22 December 2018 at around 21:38 local time after large parts of the southwestern side of Anak Krakatoa collapsed onto its caldera.",
       "takeaway": "A defining moment from 2018 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/21)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Special_Boat_Service",
+      "sourceTitle": "Morning Pack · History (12/22)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
       "sourceType": "morning-pack",
-      "readTimeSec": 16,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Insigne_Special_Boat_Service_%28SBS%29.svg/330px-Insigne_Special_Boat_Service_%28SBS%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797863282467
+      "readTimeSec": 18,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sunda_strait_tsunami.jpg/330px-Sunda_strait_tsunami.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1797946613037
     },
     {
-      "id": "mp-2026-12-21-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-22-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -50,76 +45,77 @@
       "sourceUrl": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "createdAt": 1797863282467
+      "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-07.52.43-300x170.png",
+      "createdAt": 1797946613037
     },
     {
-      "id": "mp-2026-12-21-rss-lost-and-found",
+      "id": "mp-2026-12-22-rss-mapping-our-dynamic-minds",
       "topic": "daily-pack",
-      "title": "Lost and found",
-      "body": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Watch on Aeon",
+      "title": "Mapping our dynamic minds",
+      "body": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Aeon Video",
+      "author": "Morten L Kringelbach & Gustavo Deco",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+      "sourceUrl": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/adb640c9-6e3c-4239-b7fb-70c3780555da/lost-and-found-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797863282467
+      "imageUrl": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1797946613037
     },
     {
-      "id": "mp-2026-12-21-rss-afterimages",
+      "id": "mp-2026-12-22-rss-grinding-is-making-you-worse",
       "topic": "daily-pack",
-      "title": "Afterimages",
-      "body": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+      "title": "Grinding is making you worse",
+      "body": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Bongani Kona",
+      "author": "Psyche Video",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "sourceUrl": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/b188084f-779e-43a7-9685-de65931e6013/main-nn11555517.jpg?top=138&left=0&cropWidth=2656&cropHeight=1494&width=1200&quality=75&format=auto",
-      "createdAt": 1797863282467
+      "imageUrl": "https://images.aeonmedia.co/images/fd338c13-c3a4-48b3-aeba-ac0e59cb8167/grinding-is-making-you-worse-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "createdAt": 1797946613037
     },
     {
-      "id": "mp-2026-12-21-rss-why-does-nature-rhyme-",
+      "id": "mp-2026-12-22-rss-disproof-of-a-flagship-hypothesis-le",
       "topic": "daily-pack",
-      "title": "Why Does Nature Rhyme?",
-      "body": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "body": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
       "takeaway": "Distilled from Morning Pack · Quanta Magazine. Tap \"Read\" to dive into the original piece.",
-      "author": "Natalie Wolchover",
+      "author": "Erica Klarreich",
       "sourceTitle": "Morning Pack · Quanta Magazine",
-      "sourceUrl": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "sourceUrl": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
-      "createdAt": 1797863282467
+      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+      "createdAt": 1797946613037
     },
     {
-      "id": "mp-2026-12-21-rss-the-woman-who-mapped-the-moon",
+      "id": "mp-2026-12-22-rss-how-to-live-a-miraculous-life",
       "topic": "daily-pack",
-      "title": "The Woman Who Mapped the Moon",
-      "body": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the first photograph of the Moon through the world’s largest telescope.",
+      "title": "How to Live a Miraculous Life",
+      "body": "Suppose we agree that we are here to love anyway — to love even though the work is almost unbearably difficult, even though we know that everything alive is dying, that everything beautiful is perishable, that everything we love will eventually be taken from us by one form of entropy or another, culminating with life i",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/",
       "sourceType": "morning-pack",
-      "readTimeSec": 17,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/08/hevelius15.jpg?w=680&#038;ssl=1",
-      "createdAt": 1797863282467
+      "readTimeSec": 22,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/riverofsong_doyle.jpg?fit=320%2C483&amp;ssl=1",
+      "createdAt": 1797946613037
     },
     {
-      "id": "mp-2026-12-21-hn-50980867",
+      "id": "mp-2026-12-22-hn-50999227",
       "topic": "daily-pack",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "body": "A standout essay from paul. dev currently resonating on Hacker News with 819 points and 222 community reflections.",
-      "takeaway": "Explore the original piece on paul.koeck.dev or Stash it for your next deep-work break.",
-      "author": "sdko",
-      "sourceTitle": "Morning Pack · HN (paul.koeck.dev)",
-      "sourceUrl": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "\"I can't give you that tokenizer\"",
+      "body": "A standout essay from claude. ai currently resonating on Hacker News with 2379 points and 671 community reflections.",
+      "takeaway": "Explore the original piece on claude.ai or Stash it for your next deep-work break.",
+      "author": "ubutler",
+      "sourceTitle": "Morning Pack · HN (claude.ai)",
+      "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797863282467
+      "createdAt": 1797946613037
     }
   ]
 }
