@@ -1,41 +1,42 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T13:36:53.037Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T13:14:04.081Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-22-tfa",
+      "id": "mp-2026-12-23-tfa",
       "topic": "daily-pack",
-      "title": "Title_(song)",
-      "body": "\"Title\" is a song by American singer-songwriter Meghan Trainor from her 2014 debut extended play of the same name. She wrote the track with its producer, Kevin Kadish.",
+      "title": "Richard_Thomas_Glyn",
+      "body": "Lieutenant-General Richard Thomas Glyn was a British Army officer. He joined the 82nd Regiment of Foot in 1850 after his father purchased him an ensign's commission.",
       "bullets": [
-        "Epic Records considered it for release as Trainor's second single but eventually decided on \"Lips Are Movin\" (2014).",
-        "The song is in a doo-wop style with Caribbean influences."
+        "Glyn served with the regiment in the Crimean War and rose in rank to captain before transferring to the 24th Regiment of Foot in 1856.",
+        "He served with that regiment during the Indian Mutiny and was appointed to command it in 1872."
       ],
-      "takeaway": "Today's Featured Knowledge: 2014 song by Meghan Trainor.",
+      "takeaway": "Today's Featured Knowledge: British Army officer (1831–1900).",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-22)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Title_(song)",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-23)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Thomas_Glyn",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797946613037
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Richard_Thomas_Glyn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1798031644081
     },
     {
-      "id": "mp-2026-12-22-otd-2018",
+      "id": "mp-2026-12-23-otd-2008",
       "topic": "daily-pack",
-      "title": "On This Day (2018): 2018_Sunda_Strait_tsunami",
-      "body": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.. The 2018 Sunda Strait tsunami occurred on 22 December 2018 at around 21:38 local time after large parts of the southwestern side of Anak Krakatoa collapsed onto its caldera.",
-      "takeaway": "A defining moment from 2018 on today's date.",
+      "title": "On This Day (2008): Republic_of_Guinea_Armed_Forces",
+      "body": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.. The  Guinean Armed Forces are the armed forces of Guinea.",
+      "takeaway": "A defining moment from 2008 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/22)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2018_Sunda_Strait_tsunami",
+      "sourceTitle": "Morning Pack · History (12/23)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces",
       "sourceType": "morning-pack",
-      "readTimeSec": 18,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sunda_strait_tsunami.jpg/330px-Sunda_strait_tsunami.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1797946613037
+      "readTimeSec": 15,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Guinea_Military_emblem.svg/330px-Guinea_Military_emblem.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798031644081
     },
     {
-      "id": "mp-2026-12-22-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-23-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -46,38 +47,38 @@
       "sourceType": "morning-pack",
       "readTimeSec": 21,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-07.52.43-300x170.png",
-      "createdAt": 1797946613037
+      "createdAt": 1798031644081
     },
     {
-      "id": "mp-2026-12-22-rss-mapping-our-dynamic-minds",
+      "id": "mp-2026-12-23-rss-penny-here",
       "topic": "daily-pack",
-      "title": "Mapping our dynamic minds",
-      "body": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
+      "title": "Penny, here",
+      "body": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
-      "author": "Morten L Kringelbach & Gustavo Deco",
+      "author": "Aeon Video",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "sourceUrl": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1797946613037
+      "imageUrl": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1798031644081
     },
     {
-      "id": "mp-2026-12-22-rss-grinding-is-making-you-worse",
+      "id": "mp-2026-12-23-rss-understanding-seasonal-affective-dis",
       "topic": "daily-pack",
-      "title": "Grinding is making you worse",
-      "body": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche",
+      "title": "Understanding seasonal affective disorder",
+      "body": "As the days shorten, about one per cent of people fall into depression.",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
       "author": "Psyche Video",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+      "sourceUrl": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/fd338c13-c3a4-48b3-aeba-ac0e59cb8167/grinding-is-making-you-worse-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1797946613037
+      "imageUrl": "https://images.aeonmedia.co/images/ee3470f4-62b4-40fc-9d9a-ca07cd9afa44/understanding-seasonal-affective-disorder-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "createdAt": 1798031644081
     },
     {
-      "id": "mp-2026-12-22-rss-disproof-of-a-flagship-hypothesis-le",
+      "id": "mp-2026-12-23-rss-disproof-of-a-flagship-hypothesis-le",
       "topic": "daily-pack",
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
       "body": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
@@ -88,34 +89,38 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
-      "createdAt": 1797946613037
+      "createdAt": 1798031644081
     },
     {
-      "id": "mp-2026-12-22-rss-how-to-live-a-miraculous-life",
+      "id": "mp-2026-12-23-rss-the-art-of-aimlessness-a-japanese-ar",
       "topic": "daily-pack",
-      "title": "How to Live a Miraculous Life",
-      "body": "Suppose we agree that we are here to love anyway — to love even though the work is almost unbearably difficult, even though we know that everything alive is dying, that everything beautiful is perishable, that everything we love will eventually be taken from us by one form of entropy or another, culminating with life i",
+      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+      "body": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality.",
+      "bullets": [
+        "But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for th",
+        "They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is fin"
+      ],
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/22/zen-archery/",
       "sourceType": "morning-pack",
-      "readTimeSec": 22,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/riverofsong_doyle.jpg?fit=320%2C483&amp;ssl=1",
-      "createdAt": 1797946613037
+      "readTimeSec": 21,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/zen_arhery.jpg?fit=320%2C492&amp;ssl=1",
+      "createdAt": 1798031644081
     },
     {
-      "id": "mp-2026-12-22-hn-50999227",
+      "id": "mp-2026-12-23-hn-51012156",
       "topic": "daily-pack",
-      "title": "\"I can't give you that tokenizer\"",
-      "body": "A standout essay from claude. ai currently resonating on Hacker News with 2379 points and 671 community reflections.",
-      "takeaway": "Explore the original piece on claude.ai or Stash it for your next deep-work break.",
-      "author": "ubutler",
-      "sourceTitle": "Morning Pack · HN (claude.ai)",
-      "sourceUrl": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "title": "Starship Caught",
+      "body": "A standout essay from space. com currently resonating on Hacker News with 1562 points and 832 community reflections.",
+      "takeaway": "Explore the original piece on space.com or Stash it for your next deep-work break.",
+      "author": "iamronaldo",
+      "sourceTitle": "Morning Pack · HN (space.com)",
+      "sourceUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1797946613037
+      "createdAt": 1798031644081
     }
   ]
 }
