@@ -1,42 +1,46 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T13:14:04.081Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T13:23:37.884Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-23-tfa",
+      "id": "mp-2026-12-24-tfa",
       "topic": "daily-pack",
-      "title": "Richard_Thomas_Glyn",
-      "body": "Lieutenant-General Richard Thomas Glyn was a British Army officer. He joined the 82nd Regiment of Foot in 1850 after his father purchased him an ensign's commission.",
+      "title": "Nativity_(Christus)",
+      "body": "The Nativity is a devotional mid-1450s oil-on-wood panel painting by the Early Netherlandish painter Petrus Christus. It shows a nativity scene with grisaille archways and trompe-l'œil sculptured reliefs.",
       "bullets": [
-        "Glyn served with the regiment in the Crimean War and rose in rank to captain before transferring to the 24th Regiment of Foot in 1856.",
-        "He served with that regiment during the Indian Mutiny and was appointed to command it in 1872."
+        "Christus was influenced by the first generation of Netherlandish artists, especially Jan van Eyck and Rogier van der Weyden, and the panel i",
+        "Placing archways as a framing device is a typical van der Weyden device, and here likely borrowed from that artist's Saint John Altarpiece a"
       ],
-      "takeaway": "Today's Featured Knowledge: British Army officer (1831–1900).",
+      "takeaway": "Today's Featured Knowledge: Oil on wood panel painting by Petrus Christus.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-23)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Thomas_Glyn",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-24)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nativity_(Christus)",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Richard_Thomas_Glyn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1798031644081
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Petrus_Christus_Nativit%C3%A9_Haute_r%C3%A9solution.jpg/960px-Petrus_Christus_Nativit%C3%A9_Haute_r%C3%A9solution.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798118617884
     },
     {
-      "id": "mp-2026-12-23-otd-2008",
+      "id": "mp-2026-12-24-otd-2021",
       "topic": "daily-pack",
-      "title": "On This Day (2008): Republic_of_Guinea_Armed_Forces",
-      "body": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.. The  Guinean Armed Forces are the armed forces of Guinea.",
-      "takeaway": "A defining moment from 2008 on today's date.",
+      "title": "On This Day (2021): Tatmadaw",
+      "body": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.. Tatmadaw, officially the Defence Services, is the combined military of Myanmar, comprising the three main branches of Army, Navy and Air Force.",
+      "bullets": [
+        "The 2008 Constitution requires all the armed forces of Myanmar to be under the command of the Defence Services.",
+        "Auxiliary services include the Myanmar Police Force, the Border Guard Forces, the Myanmar Coast Guard, and the People's Militia Units."
+      ],
+      "takeaway": "A defining moment from 2021 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/23)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Republic_of_Guinea_Armed_Forces",
+      "sourceTitle": "Morning Pack · History (12/24)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tatmadaw",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Guinea_Military_emblem.svg/330px-Guinea_Military_emblem.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798031644081
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Full_Emblem_of_the_Myanmar_Armed_Forces.svg/330px-Full_Emblem_of_the_Myanmar_Armed_Forces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798118617884
     },
     {
-      "id": "mp-2026-12-23-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-24-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -47,80 +51,80 @@
       "sourceType": "morning-pack",
       "readTimeSec": 21,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-07.52.43-300x170.png",
-      "createdAt": 1798031644081
+      "createdAt": 1798118617884
     },
     {
-      "id": "mp-2026-12-23-rss-penny-here",
+      "id": "mp-2026-12-24-rss-gatorville",
       "topic": "daily-pack",
-      "title": "Penny, here",
-      "body": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+      "title": "Gatorville",
+      "body": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
       "takeaway": "Distilled from Morning Pack · Aeon Essays. Tap \"Read\" to dive into the original piece.",
       "author": "Aeon Video",
       "sourceTitle": "Morning Pack · Aeon Essays",
-      "sourceUrl": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "sourceUrl": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1798031644081
+      "imageUrl": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
+      "createdAt": 1798118617884
     },
     {
-      "id": "mp-2026-12-23-rss-understanding-seasonal-affective-dis",
+      "id": "mp-2026-12-24-rss-what-does-it-take-to-see-the-world-w",
       "topic": "daily-pack",
-      "title": "Understanding seasonal affective disorder",
-      "body": "As the days shorten, about one per cent of people fall into depression.",
+      "title": "What does it take to see the world with a skater’s eye?",
+      "body": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
       "takeaway": "Distilled from Morning Pack · Psyche. Tap \"Read\" to dive into the original piece.",
-      "author": "Psyche Video",
+      "author": "Andrei A Buckareff & Brian Glenney",
       "sourceTitle": "Morning Pack · Psyche",
-      "sourceUrl": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+      "sourceUrl": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://images.aeonmedia.co/images/ee3470f4-62b4-40fc-9d9a-ca07cd9afa44/understanding-seasonal-affective-disorder-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
-      "createdAt": 1798031644081
+      "readTimeSec": 16,
+      "imageUrl": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
+      "createdAt": 1798118617884
     },
     {
-      "id": "mp-2026-12-23-rss-disproof-of-a-flagship-hypothesis-le",
+      "id": "mp-2026-12-24-rss-the-year-mathematics-changed-forever",
       "topic": "daily-pack",
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "body": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+      "title": "The Year Mathematics Changed Forever",
+      "body": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
       "takeaway": "Distilled from Morning Pack · Quanta Magazine. Tap \"Read\" to dive into the original piece.",
-      "author": "Erica Klarreich",
+      "author": "Emily Buder",
       "sourceTitle": "Morning Pack · Quanta Magazine",
-      "sourceUrl": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "sourceUrl": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
-      "createdAt": 1798031644081
+      "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
+      "createdAt": 1798118617884
     },
     {
-      "id": "mp-2026-12-23-rss-the-art-of-aimlessness-a-japanese-ar",
+      "id": "mp-2026-12-24-rss-how-to-fall-in-love-better-a-field-g",
       "topic": "daily-pack",
-      "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
-      "body": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality.",
+      "title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
+      "body": "Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life. ” But enchantment is a story we tell ourselves that tells us back to ourselves, and like every story, it can be true or false.",
       "bullets": [
-        "But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for th",
-        "They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is fin"
+        "Love is the most powerful enchantment we know, the most transformative if true and the most dangerous if false.",
+        "“When we are falsely enchanted, we desire either to possess the enchanting being or be possessed by it,” W."
       ],
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/zen_arhery.jpg?fit=320%2C492&amp;ssl=1",
-      "createdAt": 1798031644081
+      "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
+      "createdAt": 1798118617884
     },
     {
-      "id": "mp-2026-12-23-hn-51012156",
+      "id": "mp-2026-12-24-hn-51025885",
       "topic": "daily-pack",
-      "title": "Starship Caught",
-      "body": "A standout essay from space. com currently resonating on Hacker News with 1562 points and 832 community reflections.",
-      "takeaway": "Explore the original piece on space.com or Stash it for your next deep-work break.",
-      "author": "iamronaldo",
-      "sourceTitle": "Morning Pack · HN (space.com)",
-      "sourceUrl": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "title": "Shellvetica",
+      "body": "A standout essay from eieio. games currently resonating on Hacker News with 1187 points and 156 community reflections.",
+      "takeaway": "Explore the original piece on eieio.games or Stash it for your next deep-work break.",
+      "author": "samwho",
+      "sourceTitle": "Morning Pack · HN (eieio.games)",
+      "sourceUrl": "https://eieio.games/shellvetica/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1798031644081
+      "createdAt": 1798118617884
     }
   ]
 }
