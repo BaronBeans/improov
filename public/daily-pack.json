@@ -1,46 +1,38 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T13:23:37.884Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T13:12:19.269Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-24-tfa",
+      "id": "mp-2026-12-25-tfa",
       "topic": "daily-pack",
-      "title": "Nativity_(Christus)",
-      "body": "The Nativity is a devotional mid-1450s oil-on-wood panel painting by the Early Netherlandish painter Petrus Christus. It shows a nativity scene with grisaille archways and trompe-l'œil sculptured reliefs.",
-      "bullets": [
-        "Christus was influenced by the first generation of Netherlandish artists, especially Jan van Eyck and Rogier van der Weyden, and the panel i",
-        "Placing archways as a framing device is a typical van der Weyden device, and here likely borrowed from that artist's Saint John Altarpiece a"
-      ],
-      "takeaway": "Today's Featured Knowledge: Oil on wood panel painting by Petrus Christus.",
+      "title": "Unser_Mund_sei_voll_Lachens,_BWV_110",
+      "body": "Unser Mund sei voll Lachens, BWV 110, is a church cantata by Johann Sebastian Bach. He composed the Christmas cantata in Leipzig for Christmas Day and first performed it on 25 December 1725.",
+      "takeaway": "Today's Featured Knowledge: Church cantata by Johann Sebastian Bach.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-24)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Nativity_(Christus)",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-25)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Unser_Mund_sei_voll_Lachens%2C_BWV_110",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Petrus_Christus_Nativit%C3%A9_Haute_r%C3%A9solution.jpg/960px-Petrus_Christus_Nativit%C3%A9_Haute_r%C3%A9solution.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798118617884
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Page_5_from_Unser_Mund_sei_voll_Lachens%2C_BWV_110_by_J.S._Bach_I1%29.jpg/960px-Page_5_from_Unser_Mund_sei_voll_Lachens%2C_BWV_110_by_J.S._Bach_I1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798204339269
     },
     {
-      "id": "mp-2026-12-24-otd-2021",
+      "id": "mp-2026-12-25-otd-2024",
       "topic": "daily-pack",
-      "title": "On This Day (2021): Tatmadaw",
-      "body": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.. Tatmadaw, officially the Defence Services, is the combined military of Myanmar, comprising the three main branches of Army, Navy and Air Force.",
-      "bullets": [
-        "The 2008 Constitution requires all the armed forces of Myanmar to be under the command of the Defence Services.",
-        "Auxiliary services include the Myanmar Police Force, the Border Guard Forces, the Myanmar Coast Guard, and the People's Militia Units."
-      ],
-      "takeaway": "A defining moment from 2021 on today's date.",
+      "title": "On This Day (2024): Aircraft_systems",
+      "body": "After the loss of aircraft systems, Azerbaijan Airlines Flight 8243 crashed near Aktau International Airport while attempting to perform an emergency landing after being hit by a Russian defense missile.. Aircraft systems are those required to operate an aircraft efficiently and safely.",
+      "takeaway": "A defining moment from 2024 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/24)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Tatmadaw",
+      "sourceTitle": "Morning Pack · History (12/25)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aircraft_systems",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Full_Emblem_of_the_Myanmar_Armed_Forces.svg/330px-Full_Emblem_of_the_Myanmar_Armed_Forces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798118617884
+      "readTimeSec": 16,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/OV-10D%2B_Cockpit_OV-10_Squadron_2019.jpg/330px-OV-10D%2B_Cockpit_OV-10_Squadron_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798204339269
     },
     {
-      "id": "mp-2026-12-24-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-25-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -51,10 +43,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 21,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-07.52.43-300x170.png",
-      "createdAt": 1798118617884
+      "createdAt": 1798204339269
     },
     {
-      "id": "mp-2026-12-24-rss-gatorville",
+      "id": "mp-2026-12-25-rss-gatorville",
       "topic": "daily-pack",
       "title": "Gatorville",
       "body": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
@@ -65,10 +57,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1798118617884
+      "createdAt": 1798204339269
     },
     {
-      "id": "mp-2026-12-24-rss-what-does-it-take-to-see-the-world-w",
+      "id": "mp-2026-12-25-rss-what-does-it-take-to-see-the-world-w",
       "topic": "daily-pack",
       "title": "What does it take to see the world with a skater’s eye?",
       "body": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
@@ -79,10 +71,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 16,
       "imageUrl": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
-      "createdAt": 1798118617884
+      "createdAt": 1798204339269
     },
     {
-      "id": "mp-2026-12-24-rss-the-year-mathematics-changed-forever",
+      "id": "mp-2026-12-25-rss-the-year-mathematics-changed-forever",
       "topic": "daily-pack",
       "title": "The Year Mathematics Changed Forever",
       "body": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
@@ -93,10 +85,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-      "createdAt": 1798118617884
+      "createdAt": 1798204339269
     },
     {
-      "id": "mp-2026-12-24-rss-how-to-fall-in-love-better-a-field-g",
+      "id": "mp-2026-12-25-rss-how-to-fall-in-love-better-a-field-g",
       "topic": "daily-pack",
       "title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
       "body": "Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life. ” But enchantment is a story we tell ourselves that tells us back to ourselves, and like every story, it can be true or false.",
@@ -111,20 +103,20 @@
       "sourceType": "morning-pack",
       "readTimeSec": 21,
       "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
-      "createdAt": 1798118617884
+      "createdAt": 1798204339269
     },
     {
-      "id": "mp-2026-12-24-hn-51025885",
+      "id": "mp-2026-12-25-hn-51027595",
       "topic": "daily-pack",
-      "title": "Shellvetica",
-      "body": "A standout essay from eieio. games currently resonating on Hacker News with 1187 points and 156 community reflections.",
-      "takeaway": "Explore the original piece on eieio.games or Stash it for your next deep-work break.",
-      "author": "samwho",
-      "sourceTitle": "Morning Pack · HN (eieio.games)",
-      "sourceUrl": "https://eieio.games/shellvetica/",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "body": "A standout essay from semafor. com currently resonating on Hacker News with 1696 points and 610 community reflections.",
+      "takeaway": "Explore the original piece on semafor.com or Stash it for your next deep-work break.",
+      "author": "jorispeeters",
+      "sourceTitle": "Morning Pack · HN (semafor.com)",
+      "sourceUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1798118617884
+      "createdAt": 1798204339269
     }
   ]
 }
