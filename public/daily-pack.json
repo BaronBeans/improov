@@ -1,42 +1,46 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T12:46:34.178Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T15:45:03.512Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-27-tfa",
+      "id": "mp-2026-12-28-tfa",
       "topic": "daily-pack",
-      "title": "Deadalive",
-      "body": "\"Deadalive\" is the fifteenth episode of the eighth season of the science fiction television series The X-Files. It was written by executive producers Chris Carter and Frank Spotnitz, and was directed by Tony Wharmby.",
+      "title": "Ice_core",
+      "body": "An ice core is a core sample that is typically removed from an ice sheet or a high mountain glacier. Since the ice forms from the incremental buildup of annual layers of snow, lower layers are older than upper ones, and an ice core contains ice formed over a range of years.",
       "bullets": [
-        "It explores the series' alien mythology story arc.",
-        "Following its North American premiere on April 1, 2001, it received a Nielsen household rating of 7."
+        "Cores are drilled with hand augers or powered drills; they can reach depths of over 3.",
+        "1 mi), and contain ice up to 800,000 years old."
       ],
-      "takeaway": "Today's Featured Knowledge: 15th episode of the 8th season of The X-Files.",
+      "takeaway": "Today's Featured Knowledge: Cylindrical ice sheet sample.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-27)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Deadalive",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-28)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ice_core",
+      "sourceType": "morning-pack",
+      "readTimeSec": 17,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Icecore_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "createdAt": 1798472703512
+    },
+    {
+      "id": "mp-2026-12-28-otd-2018",
+      "topic": "daily-pack",
+      "title": "On This Day (2018): Netflix",
+      "body": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.. Netflix is an American subscription video on-demand over-the-top streaming media service.",
+      "bullets": [
+        "The service primarily distributes original and acquired films and television shows from various genres.",
+        "It is available internationally in multiple languages."
+      ],
+      "takeaway": "A defining moment from 2018 on today's date.",
+      "author": "Wikimedia On This Day",
+      "sourceTitle": "Morning Pack · History (12/28)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Netflix",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/d/d9/Deadalive_TXF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1798375594177
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/3c/Netflix_UI_for_Web.png/330px-Netflix_UI_for_Web.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798472703512
     },
     {
-      "id": "mp-2026-12-27-otd-2024",
-      "topic": "daily-pack",
-      "title": "On This Day (2024): President_of_South_Korea",
-      "body": "Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.. The president of the Republic of Korea, also known as the president of South Korea, is the head of state and head of government of South Korea.",
-      "takeaway": "A defining moment from 2024 on today's date.",
-      "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/27)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/President_of_South_Korea",
-      "sourceType": "morning-pack",
-      "readTimeSec": 16,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Seal_of_the_President_of_the_Republic_of_Korea.svg/330px-Seal_of_the_President_of_the_Republic_of_Korea.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798375594177
-    },
-    {
-      "id": "mp-2026-12-27-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-28-rss-year-in-review-the-knowledge-project",
       "topic": "daily-pack",
       "title": "Year In Review: The Knowledge Project",
       "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
@@ -47,10 +51,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 21,
       "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-07.52.43-300x170.png",
-      "createdAt": 1798375594177
+      "createdAt": 1798472703512
     },
     {
-      "id": "mp-2026-12-27-rss-gatorville",
+      "id": "mp-2026-12-28-rss-gatorville",
       "topic": "daily-pack",
       "title": "Gatorville",
       "body": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
@@ -61,10 +65,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1798375594177
+      "createdAt": 1798472703512
     },
     {
-      "id": "mp-2026-12-27-rss-what-does-it-take-to-see-the-world-w",
+      "id": "mp-2026-12-28-rss-what-does-it-take-to-see-the-world-w",
       "topic": "daily-pack",
       "title": "What does it take to see the world with a skater’s eye?",
       "body": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
@@ -75,10 +79,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 16,
       "imageUrl": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
-      "createdAt": 1798375594178
+      "createdAt": 1798472703512
     },
     {
-      "id": "mp-2026-12-27-rss-the-year-mathematics-changed-forever",
+      "id": "mp-2026-12-28-rss-the-year-mathematics-changed-forever",
       "topic": "daily-pack",
       "title": "The Year Mathematics Changed Forever",
       "body": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
@@ -89,38 +93,34 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-      "createdAt": 1798375594178
+      "createdAt": 1798472703512
     },
     {
-      "id": "mp-2026-12-27-rss-how-to-fall-in-love-better-a-field-g",
+      "id": "mp-2026-12-28-rss-how-to-hear-the-voice-of-intuition-m",
       "topic": "daily-pack",
-      "title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
-      "body": "Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life. ” But enchantment is a story we tell ourselves that tells us back to ourselves, and like every story, it can be true or false.",
-      "bullets": [
-        "Love is the most powerful enchantment we know, the most transformative if true and the most dangerous if false.",
-        "“When we are falsely enchanted, we desire either to possess the enchanting being or be possessed by it,” W."
-      ],
+      "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+      "body": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are.",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
       "sourceType": "morning-pack",
-      "readTimeSec": 21,
-      "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
-      "createdAt": 1798375594178
+      "readTimeSec": 23,
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/07/walker_bubbles_TheMarginalian.jpg?resize=680%2C941&#038;ssl=1",
+      "createdAt": 1798472703512
     },
     {
-      "id": "mp-2026-12-27-hn-51062875",
+      "id": "mp-2026-12-28-hn-51080837",
       "topic": "daily-pack",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "body": "A standout essay from epoch. ai currently resonating on Hacker News with 1077 points and 421 community reflections.",
-      "takeaway": "Explore the original piece on epoch.ai or Stash it for your next deep-work break.",
-      "author": "ksec",
-      "sourceTitle": "Morning Pack · HN (epoch.ai)",
-      "sourceUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "body": "A standout essay from twitter. com currently resonating on Hacker News with 2071 points and 581 community reflections.",
+      "takeaway": "Explore the original piece on twitter.com or Stash it for your next deep-work break.",
+      "author": "stefan_",
+      "sourceTitle": "Morning Pack · HN (twitter.com)",
+      "sourceUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1798375594178
+      "createdAt": 1798472703512
     }
   ]
 }
