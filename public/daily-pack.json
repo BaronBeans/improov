@@ -1,60 +1,59 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T13:46:32.689Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T13:58:38.799Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-30-tfa",
+      "id": "mp-2026-12-31-tfa",
       "topic": "daily-pack",
-      "title": "Love,_Inc._(TV_series)",
-      "body": "is an American television sitcom created by Andrew Secunda, which originally aired for one season on UPN from September 22, 2005, to May 11, 2006. With an ensemble cast led by Busy Philipps, Vince Vieluf, Reagan Gomez-Preston, Ion Overman and Holly Robinson Peete, the show revolves around five matchmakers working at a",
+      "title": "U.S._Route_31_in_Michigan",
+      "body": "US Highway 31 (US 31) is a part of the United States Numbered Highway System that runs from Alabama to the Lower Peninsula of the US state of Michigan. In Michigan, it is a state trunkline highway that runs along the western portion of the Lower Peninsula, from the Indiana–Michigan state line at Bertrand Township north",
       "bullets": [
-        "The series was produced by Chase TV, the Littlefield Company, Burg/Koules Television, and Paramount Television.",
-        "It was distributed by UPN in its original run and later by LivingTV and Nelonen in the United Kingdom and Finland respectively."
+        "6 km) route, US 31 follows the Michigan section of the St.",
+        "Joseph Valley Parkway as well as other freeways and divided highways northward to Ludington."
       ],
-      "takeaway": "Today's Featured Knowledge: American television sitcom (2005–2006).",
+      "takeaway": "Today's Featured Knowledge: U.S. Highway in Michigan.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-30)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Love%2C_Inc._(TV_series)",
+      "sourceTitle": "Morning Pack · Wikimedia (2026-12-31)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Route_31_in_Michigan",
       "sourceType": "morning-pack",
-      "readTimeSec": 17,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/en/9/95/LoveIncIntertitle.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "createdAt": 1798638392689
+      "readTimeSec": 18,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/US_31.svg/960px-US_31.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798725518799
     },
     {
-      "id": "mp-2026-12-30-otd-2013",
+      "id": "mp-2026-12-31-otd-2006",
       "topic": "daily-pack",
-      "title": "On This Day (2013): Paul-Joseph_Mukungubila",
-      "body": "Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military base in Kinshasa.. Paul Joseph Mukungubila Mutombo is a Congolese religious and political figure.",
+      "title": "On This Day (2006): War_in_Somalia_(2006–2009)",
+      "body": "War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.. The Ethiopian invasion of Somalia, also known as the Ethiopian occupation of Somalia was an armed conflict lasting from mid-2006 to early 2009.",
       "bullets": [
-        "He is the leader of the \"Church of the Lord Jesus Christ\", established in Kinshasa, Lubumbashi, Kolwezi, Kalemie, Brussels, Paris and Washin",
-        "He declared himself \"prophet of the Lord\" for \"The Ministry of Restoration from Sub-Saharan Africa \"."
+        "It began when Ethiopian military forces, supported by the United States, invaded Somalia to depose the Islamic Courts Union (ICU) and instal",
+        "The conflict evolved into a military occupation and a rapidly escalating anti-Ethiopian insurgency."
       ],
-      "takeaway": "A defining moment from 2013 on today's date.",
+      "takeaway": "A defining moment from 2006 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/30)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Paul-Joseph_Mukungubila",
+      "sourceTitle": "Morning Pack · History (12/31)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Joseph_Mukungubila_Mutombo_2.jpg/330px-Joseph_Mukungubila_Mutombo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798638392689
+      "readTimeSec": 16,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Ethiopian_tank_somalia.jpg/330px-Ethiopian_tank_somalia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798725518799
     },
     {
-      "id": "mp-2026-12-30-rss-year-in-review-the-knowledge-project",
+      "id": "mp-2026-12-31-rss-joe-hudson-how-to-quiet-your-inner-c",
       "topic": "daily-pack",
-      "title": "Year In Review: The Knowledge Project",
-      "body": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow a",
+      "title": "Joe Hudson: How to Quiet Your Inner Critic Without Losing Your Edge",
+      "body": "Most high performers believe that if they stop beating themselves up, they will lose their edge. Executive coach Joe Hudson, who has worked with Sam Altman and top leaders at Apple and Google, sees the opposite: self-abuse is usually the exact behavior that keeps people stuck.",
       "takeaway": "Distilled from Morning Pack · Farnam Street. Tap \"Read\" to dive into the original piece.",
       "author": "Craig",
       "sourceTitle": "Morning Pack · Farnam Street",
-      "sourceUrl": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+      "sourceUrl": "https://fs.blog/knowledge-project-podcast/joe-hudson/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "imageUrl": "https://fs.blog/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-07.52.43-300x170.png",
-      "createdAt": 1798638392689
+      "createdAt": 1798725518799
     },
     {
-      "id": "mp-2026-12-30-rss-gatorville",
+      "id": "mp-2026-12-31-rss-gatorville",
       "topic": "daily-pack",
       "title": "Gatorville",
       "body": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
@@ -65,10 +64,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1798638392689
+      "createdAt": 1798725518799
     },
     {
-      "id": "mp-2026-12-30-rss-what-does-it-take-to-see-the-world-w",
+      "id": "mp-2026-12-31-rss-what-does-it-take-to-see-the-world-w",
       "topic": "daily-pack",
       "title": "What does it take to see the world with a skater’s eye?",
       "body": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
@@ -79,10 +78,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 16,
       "imageUrl": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
-      "createdAt": 1798638392689
+      "createdAt": 1798725518799
     },
     {
-      "id": "mp-2026-12-30-rss-the-year-mathematics-changed-forever",
+      "id": "mp-2026-12-31-rss-the-year-mathematics-changed-forever",
       "topic": "daily-pack",
       "title": "The Year Mathematics Changed Forever",
       "body": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
@@ -93,10 +92,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-      "createdAt": 1798638392689
+      "createdAt": 1798725518799
     },
     {
-      "id": "mp-2026-12-30-rss-the-bird-in-the-heart-the-sea-in-the",
+      "id": "mp-2026-12-31-rss-the-bird-in-the-heart-the-sea-in-the",
       "topic": "daily-pack",
       "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
       "body": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined.",
@@ -107,20 +106,20 @@
       "sourceType": "morning-pack",
       "readTimeSec": 22,
       "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/poppies_love.jpg",
-      "createdAt": 1798638392689
+      "createdAt": 1798725518799
     },
     {
-      "id": "mp-2026-12-30-hn-51104011",
+      "id": "mp-2026-12-31-hn-51120999",
       "topic": "daily-pack",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "body": "A standout essay from blog. google currently resonating on Hacker News with 1702 points and 855 community reflections.",
-      "takeaway": "Explore the original piece on blog.google or Stash it for your next deep-work break.",
-      "author": "acossta",
-      "sourceTitle": "Morning Pack · HN (blog.google)",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "Ladybird is now available for Windows",
+      "body": "A standout essay from ladybird. org currently resonating on Hacker News with 1211 points and 559 community reflections.",
+      "takeaway": "Explore the original piece on ladybird.org or Stash it for your next deep-work break.",
+      "author": "frabjoused",
+      "sourceTitle": "Morning Pack · HN (ladybird.org)",
+      "sourceUrl": "https://ladybird.org/posts/windows-alpha/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1798638392689
+      "createdAt": 1798725518799
     }
   ]
 }
