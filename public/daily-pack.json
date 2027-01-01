@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T13:58:38.799Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T14:37:48.350Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2026-12-31-tfa",
+      "id": "mp-2027-01-01-tfa",
       "topic": "daily-pack",
-      "title": "U.S._Route_31_in_Michigan",
-      "body": "US Highway 31 (US 31) is a part of the United States Numbered Highway System that runs from Alabama to the Lower Peninsula of the US state of Michigan. In Michigan, it is a state trunkline highway that runs along the western portion of the Lower Peninsula, from the Indiana–Michigan state line at Bertrand Township north",
+      "title": "York_Park",
+      "body": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian Football League (AFL).",
       "bullets": [
-        "6 km) route, US 31 follows the Michigan section of the St.",
-        "Joseph Valley Parkway as well as other freeways and divided highways northward to Ludington."
+        "The stadium will become the shared home ground of the Tasmania Football Club, upon their accession to the AFL in 2028.",
+        "It is also the home ground of the North Launceston Football Club in the Northern Tasmanian Football Association (NTFA)."
       ],
-      "takeaway": "Today's Featured Knowledge: U.S. Highway in Michigan.",
+      "takeaway": "Today's Featured Knowledge: Stadium in Launceston, Tasmania.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2026-12-31)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Route_31_in_Michigan",
+      "sourceTitle": "Morning Pack · Wikimedia (2027-01-01)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/York_Park",
       "sourceType": "morning-pack",
-      "readTimeSec": 18,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/US_31.svg/960px-US_31.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798725518799
+      "readTimeSec": 15,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/York_Park_2018.jpg/960px-York_Park_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798814268350
     },
     {
-      "id": "mp-2026-12-31-otd-2006",
+      "id": "mp-2027-01-01-otd-2019",
       "topic": "daily-pack",
-      "title": "On This Day (2006): War_in_Somalia_(2006–2009)",
-      "body": "War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.. The Ethiopian invasion of Somalia, also known as the Ethiopian occupation of Somalia was an armed conflict lasting from mid-2006 to early 2009.",
+      "title": "On This Day (2019): NASA",
+      "body": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.. The National Aeronautics and Space Administration is an independent agency of the U.",
       "bullets": [
-        "It began when Ethiopian military forces, supported by the United States, invaded Somalia to depose the Islamic Courts Union (ICU) and instal",
-        "The conflict evolved into a military occupation and a rapidly escalating anti-Ethiopian insurgency."
+        "federal government responsible for the United States' civil space program, as well as research in aeronautics and space.",
+        "Headquartered in Washington, D."
       ],
-      "takeaway": "A defining moment from 2006 on today's date.",
+      "takeaway": "A defining moment from 2019 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (12/31)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)",
+      "sourceTitle": "Morning Pack · History (01/01)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/NASA",
       "sourceType": "morning-pack",
-      "readTimeSec": 16,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Ethiopian_tank_somalia.jpg/330px-Ethiopian_tank_somalia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798725518799
+      "readTimeSec": 15,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798814268350
     },
     {
-      "id": "mp-2026-12-31-rss-joe-hudson-how-to-quiet-your-inner-c",
+      "id": "mp-2027-01-01-rss-joe-hudson-how-to-quiet-your-inner-c",
       "topic": "daily-pack",
       "title": "Joe Hudson: How to Quiet Your Inner Critic Without Losing Your Edge",
       "body": "Most high performers believe that if they stop beating themselves up, they will lose their edge. Executive coach Joe Hudson, who has worked with Sam Altman and top leaders at Apple and Google, sees the opposite: self-abuse is usually the exact behavior that keeps people stuck.",
@@ -50,10 +50,10 @@
       "sourceUrl": "https://fs.blog/knowledge-project-podcast/joe-hudson/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "createdAt": 1798725518799
+      "createdAt": 1798814268350
     },
     {
-      "id": "mp-2026-12-31-rss-gatorville",
+      "id": "mp-2027-01-01-rss-gatorville",
       "topic": "daily-pack",
       "title": "Gatorville",
       "body": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
@@ -64,10 +64,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1798725518799
+      "createdAt": 1798814268350
     },
     {
-      "id": "mp-2026-12-31-rss-what-does-it-take-to-see-the-world-w",
+      "id": "mp-2027-01-01-rss-what-does-it-take-to-see-the-world-w",
       "topic": "daily-pack",
       "title": "What does it take to see the world with a skater’s eye?",
       "body": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
@@ -78,10 +78,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 16,
       "imageUrl": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
-      "createdAt": 1798725518799
+      "createdAt": 1798814268350
     },
     {
-      "id": "mp-2026-12-31-rss-the-year-mathematics-changed-forever",
+      "id": "mp-2027-01-01-rss-the-year-mathematics-changed-forever",
       "topic": "daily-pack",
       "title": "The Year Mathematics Changed Forever",
       "body": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
@@ -92,34 +92,34 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-      "createdAt": 1798725518799
+      "createdAt": 1798814268350
     },
     {
-      "id": "mp-2026-12-31-rss-the-bird-in-the-heart-the-sea-in-the",
+      "id": "mp-2027-01-01-rss-new-year-s-eve-astronomer-and-poet-r",
       "topic": "daily-pack",
-      "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
-      "body": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined.",
+      "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
+      "body": "The wonder of wading into the black lake boiling with light.",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
-      "sourceType": "morning-pack",
-      "readTimeSec": 22,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/poppies_love.jpg",
-      "createdAt": 1798725518799
-    },
-    {
-      "id": "mp-2026-12-31-hn-51120999",
-      "topic": "daily-pack",
-      "title": "Ladybird is now available for Windows",
-      "body": "A standout essay from ladybird. org currently resonating on Hacker News with 1211 points and 559 community reflections.",
-      "takeaway": "Explore the original piece on ladybird.org or Stash it for your next deep-work break.",
-      "author": "frabjoused",
-      "sourceTitle": "Morning Pack · HN (ladybird.org)",
-      "sourceUrl": "https://ladybird.org/posts/windows-alpha/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1798725518799
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/aresponsibilitytoawe.jpg?fit=320%2C512&amp;ssl=1",
+      "createdAt": 1798814268350
+    },
+    {
+      "id": "mp-2027-01-01-hn-51138528",
+      "topic": "daily-pack",
+      "title": "Grok 5",
+      "body": "A standout essay from spacexsi. com currently resonating on Hacker News with 1098 points and 760 community reflections.",
+      "takeaway": "Explore the original piece on spacexsi.com or Stash it for your next deep-work break.",
+      "author": "jdoliner",
+      "sourceTitle": "Morning Pack · HN (spacexsi.com)",
+      "sourceUrl": "https://spacexsi.com/news/grok-5",
+      "sourceType": "morning-pack",
+      "readTimeSec": 15,
+      "createdAt": 1798814268350
     }
   ]
 }
