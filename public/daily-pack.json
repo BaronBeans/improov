@@ -1,46 +1,42 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T14:37:48.350Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T13:09:56.106Z",
   "generator": "extractive",
   "cards": [
     {
-      "id": "mp-2027-01-01-tfa",
+      "id": "mp-2027-01-02-tfa",
       "topic": "daily-pack",
-      "title": "York_Park",
-      "body": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian Football League (AFL).",
-      "bullets": [
-        "The stadium will become the shared home ground of the Tasmania Football Club, upon their accession to the AFL in 2028.",
-        "It is also the home ground of the North Launceston Football Club in the Northern Tasmanian Football Association (NTFA)."
-      ],
-      "takeaway": "Today's Featured Knowledge: Stadium in Launceston, Tasmania.",
+      "title": "History_of_education_in_Wales_(1870–1939)",
+      "body": "Education was expanded greatly in Wales, a country in the United Kingdom, between the passage of the Elementary Education Act 1870 and the outbreak of the Second World War. This included the development of compulsory and publicly funded education, the creation of a national administrative framework for schools, and inc",
+      "takeaway": "Distilled from Morning Pack · Wikimedia (2027-01-02). Tap \"Read\" to dive into the original piece.",
       "author": "Wikipedia Featured",
-      "sourceTitle": "Morning Pack · Wikimedia (2027-01-01)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/York_Park",
+      "sourceTitle": "Morning Pack · Wikimedia (2027-01-02)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/History_of_education_in_Wales_(1870%E2%80%931939)",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/York_Park_2018.jpg/960px-York_Park_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798814268350
+      "readTimeSec": 19,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Yr_Ysgol_Gymraeg_%28Hwiangerddi%29.jpg/960px-Yr_Ysgol_Gymraeg_%28Hwiangerddi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798895396105
     },
     {
-      "id": "mp-2027-01-01-otd-2019",
+      "id": "mp-2027-01-02-otd-2022",
       "topic": "daily-pack",
-      "title": "On This Day (2019): NASA",
-      "body": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.. The National Aeronautics and Space Administration is an independent agency of the U.",
+      "title": "On This Day (2022): 2022_Kazakh_unrest",
+      "body": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.. The 2022 Kazakh unrest, also known as January Events, Bloody January, or the January Tragedy, was a series of mass protests and ci",
       "bullets": [
-        "federal government responsible for the United States' civil space program, as well as research in aeronautics and space.",
-        "Headquartered in Washington, D."
+        "The protests began peacefully in the oil-producing city of Zhanaozen and quickly spread to other cities in the country, especially the natio",
+        "During the week-long violent unrest and crackdowns, 227 people were killed and over 9,900 were arrested, according to Kazakh officials."
       ],
-      "takeaway": "A defining moment from 2019 on today's date.",
+      "takeaway": "A defining moment from 2022 on today's date.",
       "author": "Wikimedia On This Day",
-      "sourceTitle": "Morning Pack · History (01/01)",
-      "sourceUrl": "https://en.wikipedia.org/wiki/NASA",
+      "sourceTitle": "Morning Pack · History (01/02)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest",
       "sourceType": "morning-pack",
-      "readTimeSec": 15,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "createdAt": 1798814268350
+      "readTimeSec": 19,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg/330px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "createdAt": 1798895396105
     },
     {
-      "id": "mp-2027-01-01-rss-joe-hudson-how-to-quiet-your-inner-c",
+      "id": "mp-2027-01-02-rss-joe-hudson-how-to-quiet-your-inner-c",
       "topic": "daily-pack",
       "title": "Joe Hudson: How to Quiet Your Inner Critic Without Losing Your Edge",
       "body": "Most high performers believe that if they stop beating themselves up, they will lose their edge. Executive coach Joe Hudson, who has worked with Sam Altman and top leaders at Apple and Google, sees the opposite: self-abuse is usually the exact behavior that keeps people stuck.",
@@ -50,10 +46,10 @@
       "sourceUrl": "https://fs.blog/knowledge-project-podcast/joe-hudson/",
       "sourceType": "morning-pack",
       "readTimeSec": 21,
-      "createdAt": 1798814268350
+      "createdAt": 1798895396105
     },
     {
-      "id": "mp-2027-01-01-rss-gatorville",
+      "id": "mp-2027-01-02-rss-gatorville",
       "topic": "daily-pack",
       "title": "Gatorville",
       "body": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
@@ -64,10 +60,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://images.aeonmedia.co/images/fd976f5f-0e69-44b5-9a1f-59d22e08d81a/gatorville-landscape.jpg?width=1200&quality=75&format=auto",
-      "createdAt": 1798814268350
+      "createdAt": 1798895396105
     },
     {
-      "id": "mp-2027-01-01-rss-what-does-it-take-to-see-the-world-w",
+      "id": "mp-2027-01-02-rss-what-does-it-take-to-see-the-world-w",
       "topic": "daily-pack",
       "title": "What does it take to see the world with a skater’s eye?",
       "body": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
@@ -78,10 +74,10 @@
       "sourceType": "morning-pack",
       "readTimeSec": 16,
       "imageUrl": "https://images.aeonmedia.co/images/61f6e828-0d1a-489c-9bf8-fb3db2480ae0/sz-final-gettyimages-1264216288.jpg?top=209&left=0&cropWidth=2736&cropHeight=1539&width=1200&quality=75&format=auto",
-      "createdAt": 1798814268350
+      "createdAt": 1798895396105
     },
     {
-      "id": "mp-2027-01-01-rss-the-year-mathematics-changed-forever",
+      "id": "mp-2027-01-02-rss-the-year-mathematics-changed-forever",
       "topic": "daily-pack",
       "title": "The Year Mathematics Changed Forever",
       "body": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
@@ -92,34 +88,34 @@
       "sourceType": "morning-pack",
       "readTimeSec": 15,
       "imageUrl": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-      "createdAt": 1798814268350
+      "createdAt": 1798895396105
     },
     {
-      "id": "mp-2027-01-01-rss-new-year-s-eve-astronomer-and-poet-r",
+      "id": "mp-2027-01-02-rss-a-spell-against-stagnation-john-o-do",
       "topic": "daily-pack",
-      "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
-      "body": "The wonder of wading into the black lake boiling with light.",
+      "title": "A Spell Against Stagnation: John O’Donohue on Beginnings",
+      "body": "\"Our very life here depends directly on continuous acts of beginning.",
       "takeaway": "Distilled from Morning Pack · The Marginalian. Tap \"Read\" to dive into the original piece.",
       "author": "Maria Popova",
       "sourceTitle": "Morning Pack · The Marginalian",
-      "sourceUrl": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
+      "sourceUrl": "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/aresponsibilitytoawe.jpg?fit=320%2C512&amp;ssl=1",
-      "createdAt": 1798814268350
+      "imageUrl": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/odonohue_bless.jpg?fit=320%2C485&amp;ssl=1",
+      "createdAt": 1798895396106
     },
     {
-      "id": "mp-2027-01-01-hn-51138528",
+      "id": "mp-2027-01-02-hn-51136885",
       "topic": "daily-pack",
-      "title": "Grok 5",
-      "body": "A standout essay from spacexsi. com currently resonating on Hacker News with 1098 points and 760 community reflections.",
-      "takeaway": "Explore the original piece on spacexsi.com or Stash it for your next deep-work break.",
-      "author": "jdoliner",
-      "sourceTitle": "Morning Pack · HN (spacexsi.com)",
-      "sourceUrl": "https://spacexsi.com/news/grok-5",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "body": "A standout essay from river. ai currently resonating on Hacker News with 1127 points and 270 community reflections.",
+      "takeaway": "Explore the original piece on river.ai or Stash it for your next deep-work break.",
+      "author": "jasondavies",
+      "sourceTitle": "Morning Pack · HN (river.ai)",
+      "sourceUrl": "https://river.ai/river-1-base",
       "sourceType": "morning-pack",
       "readTimeSec": 15,
-      "createdAt": 1798814268350
+      "createdAt": 1798895396106
     }
   ]
 }
